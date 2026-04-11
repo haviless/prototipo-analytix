@@ -1,0 +1,1002 @@
+RUC,Nombre_Empresa,Codigo_Sector,Sector,Codigo_Tipo_Empresa,Tipo_Empresa,Fecha_Evaluacion,D1,D2,D3,D4,D5,D6,D7,D8,Score,Nivel_Madurez
+79114017313,Cases Ltd,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,3.0,4.0,5.0,2.0,4.0,5.0,5.0,3.546,M4
+28458644922,"Batalla, Sáenz and Rodriguez",SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,3.0,2.0,3.0,1.0,2.0,3.0,4.0,2.272,M2
+45970909986,Querol-Aragón,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,3.0,4.0,5.0,3.0,1.0,1.0,4.0,2.352,M2
+78385858449,Bou-Corral,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,3.0,5.0,3.0,2.0,5.0,5.0,3.465,M3
+86861259383,"Herrera, Cuervo and Torrecilla",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,1.0,1.0,3.0,3.0,5.0,1.0,4.0,2.16,M2
+83690670594,Valencia-Porta,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,1.0,1.0,4.0,1.0,5.0,4.0,5.0,2.62,M3
+2223407996,Villa Group,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,1.0,4.0,2.0,4.0,5.0,3.0,1.0,2.464,M2
+65419086536,"Agustín, Aguado and Tejera",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,1.0,1.0,2.0,1.0,5.0,4.0,5.0,2.412,M2
+79721334806,Caro Ltd,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,4.0,2.0,1.0,1.0,3.0,3.0,3.0,1.99,M2
+20909468474,"Madrid, Viñas and Burgos",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,5.0,3.0,5.0,4.0,3.0,5.0,2.0,4.213,M4
+39199729088,"Amat, Mayoral and Galan",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,4.0,2.0,1.0,3.0,1.0,1.0,4.0,2.486,M2
+79297430617,Múgica Ltd,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,5.0,5.0,3.0,5.0,2.0,2.0,1.0,3.443,M3
+37030112764,Torrents Ltd,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,5.0,5.0,1.0,4.0,5.0,5.0,1.0,2.76,M3
+90199304560,Peñas-Cordero,SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,4.0,4.0,1.0,5.0,2.0,1.0,2.0,3.267,M3
+45029990434,Colom-Feijoo,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,2.0,4.0,3.0,3.0,4.0,2.0,5.0,3.114,M3
+1332620576,Calderón-Puerta,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,5.0,4.0,5.0,4.0,4.0,4.0,3.708,M4
+12962752890,"Asensio, Puerta and Navarro",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,2.0,5.0,2.0,4.0,1.0,5.0,2.817,M3
+88898380980,Gomez-Moliner,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,3.0,5.0,2.0,4.0,2.0,3.0,5.0,3.57,M4
+11530657232,"Palomar, Aliaga and Alcaraz",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,2.0,3.0,3.0,5.0,2.0,1.0,2.115,M2
+887413646,Osuna-Diez,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,2.0,3.0,5.0,3.0,5.0,5.0,1.0,3.46,M3
+15265432198,Folch Group,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,3.0,1.0,5.0,4.0,1.0,2.0,3.0,3.113,M3
+21391994191,Taboada Ltd,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,3.0,5.0,4.0,1.0,2.0,5.0,2.0,2.528,M3
+56887928459,Esteban-Galán,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,5.0,5.0,1.0,3.0,5.0,2.0,5.0,4.213,M4
+24140369963,Salas-Batlle,SEC4,Energía,TE-4,Gran empresa,2025-12-09,5.0,3.0,3.0,5.0,1.0,1.0,2.0,2.0,3.3,M3
+6400020978,Bernal Ltd,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,5.0,1.0,2.0,1.0,1.0,4.0,2.0,2.739,M3
+46607513812,"Frías, Cordero and Hervás",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,2.0,4.0,3.0,1.0,1.0,5.0,5.0,2.432,M2
+21283622346,"Milla, Martínez and Vilanova",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,3.0,5.0,5.0,4.0,2.0,4.0,3.0,3.97,M4
+78978692192,Sacristán-Echevarría,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,5.0,5.0,1.0,3.0,2.0,2.0,4.0,3.02,M3
+92606198255,"Galindo, Soto and Pino",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,5.0,4.0,3.0,2.0,3.0,1.0,2.0,2.08,M2
+43489208238,Prado-Araujo,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,4.0,3.0,1.0,5.0,2.0,1.0,5.0,4.0,3.421,M3
+34861641550,"Ibañez, Sandoval and Sanz",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,5.0,3.0,2.0,1.0,4.0,5.0,2.655,M3
+86435960876,Herrera-Batlle,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,5.0,5.0,1.0,5.0,3.0,2.0,2.637,M3
+43087629063,Villalba-Arana,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,4.0,1.0,5.0,2.0,4.0,3.0,3.24,M3
+50629265327,Olmo-Carreño,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,1.0,3.0,1.0,5.0,1.0,5.0,3.0,2.144,M2
+38100514525,"Gargallo, Puente and Cadenas",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,5.0,5.0,4.0,2.0,3.0,2.0,2.0,3.46,M3
+11960579389,Rojas Group,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,5.0,5.0,1.0,5.0,1.0,5.0,3.0,3.4,M3
+78147037564,Vilanova-Belmonte,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,1.0,1.0,4.0,3.0,5.0,3.0,3.0,2.32,M2
+91165600037,Escamilla LLC,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,3.0,1.0,3.0,3.0,3.0,4.0,2.736,M3
+88542175907,"Ripoll, Briones and Soto",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,1.0,2.0,1.0,2.0,3.0,2.0,3.0,1.608,M2
+49598620054,"Diego, Pastor and Suárez",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,2.0,1.0,5.0,4.0,2.0,4.0,3.0,3.575,M4
+51809011662,Leal-Duarte,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,5.0,2.0,1.0,2.0,1.0,5.0,3.0,2.959,M3
+93669807671,Beltran and Sons,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,4.0,5.0,1.0,1.0,1.0,2.0,2.0,1.84,M2
+34872171812,"Guzmán, Fernández and Mulet",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,3.0,3.0,2.0,5.0,4.0,1.0,2.0,3.399,M3
+12463067313,"Manso, Santiago and Castells",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,4.0,1.0,4.0,1.0,3.0,1.0,2.547,M3
+54399095286,"Cabo, Alba and Trillo",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,5.0,3.0,4.0,5.0,2.0,3.0,1.0,3.0,3.41,M3
+9079239205,Rocha-Giralt,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,5.0,3.0,2.0,2.0,2.0,4.0,5.0,3.0,3.17,M3
+92450265462,Arias-Ibañez,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,2.0,1.0,2.0,4.0,4.0,5.0,3.0,2.286,M2
+6201751248,Arco-Feijoo,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,5.0,5.0,1.0,5.0,3.0,2.0,4.0,3.213,M3
+52027933209,Chaves PLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,3.0,2.0,3.0,3.0,2.0,2.0,1.0,2.79,M3
+26813451681,Fuster PLC,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,4.0,3.0,4.0,2.0,2.0,5.0,3.0,3.078,M3
+75343169041,Barriga LLC,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,5.0,5.0,5.0,4.0,2.0,1.0,3.0,4.29,M4
+67526760705,Calvo and Sons,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,2.0,3.0,4.0,5.0,4.0,4.0,5.0,2.0,2.92,M3
+63460231406,Frías LLC,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,3.0,2.0,4.0,3.0,2.0,2.0,1.0,2.893,M3
+27680923058,"Elías, Castilla and Gonzalez",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,4.0,4.0,2.0,1.0,5.0,3.0,5.0,3.033,M3
+33462349712,Elorza LLC,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,4.0,3.0,3.0,2.0,2.0,1.0,4.0,2.295,M2
+70454750553,"Vicens, Alemany and Pacheco",SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,5.0,1.0,1.0,5.0,5.0,4.0,1.0,2.408,M2
+73749881482,Calderon-Paredes,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,1.0,4.0,4.0,4.0,1.0,4.0,2.394,M2
+1809332330,Garriga Inc,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,4.0,5.0,1.0,5.0,3.0,3.0,2.0,3.872,M4
+75686048094,"Pinedo, Sarabia and Heras",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,3.0,5.0,1.0,3.0,4.0,2.0,5.0,2.504,M3
+29705453549,Asenjo LLC,SEC3,Construcción,TE-1,Microempresa,2025-12-09,3.0,5.0,3.0,4.0,5.0,5.0,2.0,2.0,2.8,M3
+45612805219,"Cornejo, Bolaños and Comas",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,4.0,1.0,1.0,2.0,1.0,5.0,4.0,2.024,M2
+10815688595,Melero PLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,3.0,4.0,3.0,2.0,1.0,4.0,2.0,1.0,1.856,M2
+47903418191,"Expósito, Jover and Pons",SEC4,Energía,TE-1,Microempresa,2025-12-09,4.0,5.0,3.0,3.0,3.0,1.0,1.0,2.0,2.312,M2
+81154384536,Gallego PLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,5.0,2.0,5.0,5.0,5.0,4.0,2.0,3.75,M4
+32716184808,Esparza-Caballero,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,5.0,3.0,4.0,1.0,3.0,4.0,4.0,3.24,M3
+6300942874,"Bru, Montenegro and Querol",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,2.0,4.0,2.0,5.0,3.0,3.0,2.718,M3
+82679053534,Grau Ltd,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,3.0,5.0,5.0,3.0,2.0,4.0,1.0,2.992,M3
+19847093912,"Yuste, Llorente and Monreal",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,4.0,3.0,5.0,1.0,5.0,1.0,2.0,2.78,M3
+52285849305,Suarez-Caballero,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,2.0,1.0,1.0,3.0,1.0,5.0,3.0,2.0,2.31,M2
+11009206043,"Alberto, Carmona and Ribera",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,3.0,5.0,5.0,2.0,5.0,5.0,3.303,M3
+78624317986,"Tena, Pavón and Infante",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,5.0,1.0,1.0,3.0,3.0,2.0,1.0,1.0,1.728,M2
+77504323212,Amorós and Sons,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,4.0,3.0,5.0,5.0,3.0,4.0,1.0,3.0,4.169,M4
+29308664045,Paredes-Casas,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,3.0,5.0,2.0,3.0,4.0,1.0,2.565,M3
+76054910526,"Valencia, Gómez and Flores",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,2.0,2.0,1.0,3.0,5.0,4.0,3.0,2.73,M3
+33512584917,Acuña-Galan,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,1.0,2.0,5.0,2.0,2.0,1.0,3.0,2.926,M3
+91599581708,Acosta-Rodríguez,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,5.0,5.0,2.0,1.0,4.0,3.0,2.0,3.25,M3
+42712584939,Carreras and Sons,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,2.0,2.0,4.0,3.0,2.0,4.0,1.0,2.805,M3
+75744496823,Zamorano-Sanabria,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,2.0,3.0,1.0,5.0,5.0,2.0,5.0,3.322,M3
+37294104352,"Mosquera, Ricart and Cerezo",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,1.0,5.0,4.0,1.0,2.0,5.0,3.0,5.0,3.388,M3
+36015231707,Roselló-Belmonte,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,4.0,4.0,3.0,5.0,1.0,5.0,3.465,M3
+67745268356,Tormo Inc,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,2.0,2.0,3.0,1.0,5.0,2.0,1.0,1.856,M2
+62931571280,"Ortuño, Diaz and Murillo",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,3.0,3.0,1.0,3.0,5.0,4.0,3.15,M3
+80215916833,"Colomer, Rosselló and Macias",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,5.0,2.0,1.0,2.0,2.0,5.0,3.0,2.376,M2
+33208307802,"Moraleda, Pino and Reyes",SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,5.0,4.0,3.0,1.0,2.0,4.0,3.0,2.376,M2
+7825971852,Martínez PLC,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,5.0,3.0,2.0,2.0,4.0,2.0,2.0,2.336,M2
+38543374990,"Serna, Osorio and Merino",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,5.0,3.0,5.0,2.0,5.0,1.0,2.979,M3
+86482994598,Salgado PLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,4.0,5.0,1.0,4.0,1.0,2.0,4.0,5.0,2.496,M1
+10698176899,Adadia PLC,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,1.0,2.0,1.0,5.0,1.0,2.0,3.0,2.25,M2
+21433165032,Palacios PLC,SEC4,Energía,TE-4,Gran empresa,2025-12-09,3.0,4.0,5.0,5.0,1.0,1.0,1.0,3.0,3.531,M4
+40619081292,"Olmedo, Díaz and Gimenez",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,4.0,5.0,4.0,3.0,1.0,3.0,2.0,4.0,3.531,M4
+79524156933,"Salvador, Pombo and Pacheco",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,4.0,3.0,2.0,2.0,1.0,1.0,2.0,5.0,2.618,M3
+94711184370,Bellido-Narváez,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,2.0,1.0,5.0,3.0,4.0,2.0,2.0,2.74,M3
+38670251477,"Quiroga, Sancho and Blanch",SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,3.0,5.0,2.0,5.0,5.0,4.0,2.0,2.744,M3
+78729551468,Pinto PLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,3.0,5.0,3.0,4.0,1.0,1.0,5.0,2.552,M3
+44748281209,Acero-Manzanares,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,4.0,2.0,5.0,3.0,3.0,3.0,4.0,4.037,M4
+31987541316,"Pastor, Pomares and Ropero",SEC4,Energía,TE-1,Microempresa,2025-12-09,3.0,1.0,3.0,1.0,1.0,3.0,4.0,5.0,2.0,M2
+96416222084,Mayoral Inc,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,2.0,4.0,1.0,3.0,4.0,2.0,2.232,M2
+52129785919,Estévez-Sola,SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,2.0,2.0,1.0,1.0,4.0,1.0,3.0,1.376,M1
+57433870966,Zorrilla-Vega,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,4.0,3.0,4.0,3.0,5.0,5.0,2.0,3.71,M4
+33415358696,"Rey, Pozuelo and Armengol",SEC4,Energía,TE-4,Gran empresa,2025-12-09,5.0,5.0,4.0,3.0,5.0,5.0,1.0,3.0,4.202,M4
+82712653404,Ramos-Mateo,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,3.0,5.0,1.0,1.0,5.0,4.0,2.0,2.584,M3
+1166473770,Santos-Cordero,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,4.0,1.0,5.0,3.0,3.0,1.0,4.0,2.0,2.952,M3
+99424857710,Pinilla and Sons,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,1.0,3.0,1.0,3.0,1.0,3.0,5.0,2.34,M2
+45792457540,Mendizábal LLC,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,1.0,2.0,4.0,1.0,2.0,4.0,1.0,2.33,M2
+15951794551,"Morell, Sebastián and Gordillo",SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,2.0,2.0,3.0,5.0,1.0,4.0,4.0,2.344,M2
+460994231,Pellicer-Colom,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,4.0,1.0,1.0,5.0,1.0,5.0,4.0,2.168,M2
+1550400361,Sales-Lledó,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,3.0,1.0,4.0,1.0,1.0,4.0,1.0,2.43,M2
+97672895136,Millán Group,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,4.0,3.0,5.0,2.0,1.0,5.0,3.0,2.744,M3
+10083180738,Vilanova Ltd,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,1.0,2.0,2.0,3.0,5.0,4.0,2.0,3.0,2.2,M2
+41879081916,"Uría, Pavón and Briones",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,5.0,3.0,1.0,5.0,2.0,4.0,4.0,3.696,M4
+29305159013,Arnaiz PLC,SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,1.0,3.0,1.0,5.0,1.0,2.0,5.0,2.008,M2
+10674035380,Barrera and Sons,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,2.0,3.0,4.0,2.0,4.0,5.0,5.0,2.896,M3
+6769612967,"Espejo, Olivé and Miguel",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,2.0,3.0,2.0,1.0,5.0,5.0,5.0,3.751,M4
+6479079685,Roura-Machado,SEC4,Energía,TE-4,Gran empresa,2025-12-09,5.0,3.0,2.0,1.0,3.0,3.0,5.0,2.0,3.08,M3
+64444810521,Palomo Group,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,5.0,2.0,4.0,5.0,2.0,4.0,2.943,M3
+40309920654,"Rocha, Rodrigo and Gallart",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,4.0,4.0,5.0,3.0,2.0,4.0,1.0,4.125,M4
+46843159039,Cardona Ltd,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,5.0,3.0,4.0,4.0,2.0,3.0,3.0,3.2,M3
+42939336602,Rueda PLC,SEC4,Energía,TE-4,Gran empresa,2025-12-09,3.0,5.0,3.0,4.0,3.0,5.0,4.0,3.0,3.916,M4
+12926335473,Vives and Sons,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,1.0,5.0,5.0,1.0,1.0,5.0,3.0,1.0,2.08,M2
+14858440519,Solís PLC,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,2.0,3.0,1.0,5.0,3.0,1.0,5.0,2.75,M3
+93831434437,"Montesinos, Navarro and Gimeno",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,4.0,5.0,3.0,5.0,2.0,5.0,1.0,3.92,M4
+56864840088,"Román, Perera and Pi",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,2.0,2.0,3.0,2.0,3.0,1.0,5.0,2.61,M3
+53433776345,"Estrada, Guardiola and Ayala",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,2.0,3.0,4.0,1.0,2.0,1.0,1.0,2.16,M2
+63958116311,"Yuste, Sanz and Zamora",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,3.0,3.0,3.0,5.0,2.0,3.0,3.0,3.63,M4
+13019584699,"Sarabia, Antúnez and Tapia",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,2.0,2.0,2.0,5.0,1.0,3.0,4.0,5.0,2.83,M3
+61555434444,Morales Group,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,1.0,5.0,4.0,2.0,5.0,5.0,3.357,M3
+4786385552,"Barral, Diéguez and Ballester",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,1.0,5.0,3.0,4.0,1.0,2.0,1.0,2.89,M3
+80135785147,Porcel-Arco,SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,2.0,3.0,5.0,3.0,4.0,4.0,5.0,3.0,M3
+84620276488,"Suarez, Porras and Solana",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,3.0,2.0,5.0,1.0,2.0,1.0,5.0,2.352,M2
+73948262274,"Lerma, Huguet and Nieto",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,5.0,5.0,3.0,1.0,4.0,3.0,3.465,M3
+53311017188,Gonzalo-Madrigal,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,1.0,3.0,2.0,4.0,1.0,3.0,1.0,2.304,M2
+55862092154,Navas-Aguado,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,1.0,1.0,4.0,3.0,2.0,4.0,5.0,2.312,M2
+33287010253,Arroyo-Pozo,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,5.0,3.0,4.0,4.0,3.0,3.0,4.0,3.78,M4
+5857667481,Segarra Inc,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,3.0,1.0,5.0,1.0,3.0,1.0,2.736,M3
+43617819865,"Riba, Casanovas and Doménech",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,3.0,5.0,4.0,1.0,4.0,4.0,1.0,3.18,M3
+85681751772,Valcárcel LLC,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,1.0,2.0,4.0,3.0,4.0,4.0,4.0,2.376,M2
+11020379015,Blázquez-Mármol,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,2.0,1.0,5.0,1.0,3.0,3.0,3.0,2.728,M3
+76503298203,Sandoval-Asenjo,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,5.0,5.0,3.0,5.0,2.0,4.0,2.0,2.0,2.824,M3
+64417457932,Estrada LLC,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,4.0,3.0,1.0,3.0,4.0,3.0,4.0,2.574,M3
+59038103333,Adadia-Bayona,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,3.0,4.0,3.0,5.0,4.0,3.0,3.0,3.751,M4
+17735768816,"Montenegro, Ballester and Arribas",SEC4,Energía,TE-1,Microempresa,2025-12-09,3.0,5.0,5.0,5.0,4.0,5.0,4.0,3.0,3.4,M3
+17885719566,Acuña Group,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,5.0,1.0,4.0,1.0,3.0,5.0,2.0,3.212,M3
+64180753560,"Cabanillas, Coloma and Jurado",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,4.0,4.0,2.0,4.0,4.0,5.0,3.006,M3
+25852602092,Cuevas PLC,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,4.0,1.0,1.0,4.0,2.0,2.0,4.0,2.032,M2
+91747320455,Revilla Inc,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,1.0,1.0,2.0,5.0,5.0,4.0,2.61,M3
+83245247232,"Vaquero, Querol and Castilla",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,3.0,5.0,3.0,2.0,4.0,5.0,1.0,2.592,M3
+42520935345,Hervia PLC,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,1.0,4.0,4.0,3.0,2.0,3.0,4.0,3.25,M3
+11361219379,Silva PLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,1.0,3.0,1.0,5.0,4.0,1.0,2.0,2.34,M2
+65466343603,Reguera LLC,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,3.0,1.0,5.0,1.0,2.0,4.0,2.0,2.55,M3
+97191149964,Seco-Ramos,SEC4,Energía,TE-4,Gran empresa,2025-12-09,3.0,5.0,5.0,1.0,1.0,5.0,5.0,2.0,3.366,M3
+16355334330,"Duran, Elorza and Ruano",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,4.0,1.0,1.0,4.0,2.0,4.0,2.187,M2
+21461007877,Mora-Iglesias,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,4.0,4.0,2.0,1.0,1.0,5.0,2.0,5.0,2.706,M3
+10616768361,"Barón, Muñoz and Ángel",SEC4,Energía,TE-1,Microempresa,2025-12-09,4.0,3.0,1.0,2.0,3.0,5.0,1.0,1.0,1.8,M2
+46219806167,Real PLC,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,2.0,4.0,5.0,1.0,2.0,1.0,2.817,M3
+81134559464,Rojas-Caballero,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,4.0,4.0,4.0,2.0,1.0,4.0,1.0,4.0,3.135,M3
+15098581787,"Baños, López and Pareja",SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,5.0,3.0,2.0,2.0,5.0,4.0,1.0,2.805,M3
+55880282030,Segarra-Robles,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,4.0,1.0,4.0,3.0,1.0,5.0,4.0,3.26,M3
+69743665548,"Hurtado, Neira and Viana",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,2.0,5.0,4.0,2.0,5.0,5.0,2.0,3.77,M4
+55978006538,"Suárez, Alcaraz and Álvarez",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,5.0,5.0,5.0,5.0,3.0,3.0,3.672,M4
+66851333579,Olivé-Palomar,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,3.0,2.0,3.0,4.0,3.0,5.0,4.0,3.531,M4
+78299506838,Bárcena and Sons,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,2.0,3.0,1.0,1.0,1.0,3.0,1.0,2.0,M2
+5720903935,"Sabater, Prada and Benet",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,4.0,3.0,4.0,2.0,5.0,5.0,2.0,3.56,M4
+91723030361,"Cañizares, Ramón and Ledesma",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,2.0,2.0,3.0,4.0,1.0,3.0,2.0,2.115,M2
+75091264795,Agullo PLC,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,5.0,4.0,4.0,3.0,2.0,1.0,2.664,M3
+42644980852,España Inc,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,4.0,4.0,1.0,2.0,1.0,4.0,4.0,2.75,M3
+30384959754,Uriarte-Mora,SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,5.0,1.0,5.0,5.0,2.0,1.0,5.0,2.464,M2
+18180674088,Francisco Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,3.0,4.0,4.0,5.0,3.0,1.0,4.0,3.41,M3
+76697257238,Zamora-Mármol,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,5.0,3.0,4.0,2.0,3.0,1.0,2.889,M3
+47896023205,Codina PLC,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,3.0,2.0,4.0,4.0,4.0,1.0,2.412,M2
+44745046501,"Tejedor, Monreal and Serrano",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,3.0,2.0,5.0,4.0,2.0,3.0,3.0,3.48,M3
+66321739346,Gálvez LLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,3.0,4.0,3.0,3.0,4.0,3.0,2.0,2.28,M2
+38171723806,"Crespo, Zurita and Escudero",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,4.0,4.0,3.0,1.0,5.0,3.0,2.0,2.496,M1
+43812769211,Ordóñez Group,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,1.0,3.0,2.0,5.0,5.0,4.0,4.0,2.512,M3
+60836710664,Berenguer-Bellido,SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,5.0,4.0,3.0,2.0,5.0,5.0,1.0,2.408,M2
+37012392057,"Ferrer, Reguera and Diez",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,5.0,4.0,5.0,2.0,4.0,1.0,1.0,3.377,M3
+86319708744,Criado Group,SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,2.0,2.0,3.0,1.0,3.0,3.0,3.0,1.84,M2
+706407834,Pulido Inc,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,4.0,4.0,1.0,5.0,2.0,2.0,2.781,M3
+91735553224,Sevillano Ltd,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,4.0,4.0,4.0,2.0,1.0,3.0,2.673,M3
+10731622648,Quirós Group,SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,4.0,2.0,1.0,2.0,2.0,3.0,4.0,2.112,M2
+47479436339,"Bertrán, Beltrán and Escobar",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,1.0,5.0,3.0,2.0,3.0,2.0,2.61,M3
+41097329723,"Bayón, Araujo and Paredes",SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,5.0,1.0,5.0,3.0,3.0,5.0,1.0,2.408,M2
+26488634355,Paniagua-Viña,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,1.0,4.0,2.0,2.0,4.0,2.0,2.376,M2
+4940423490,Ruiz Inc,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,4.0,1.0,5.0,1.0,5.0,4.0,2.952,M3
+21277092859,"Boix, Barrera and Hernandez",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,4.0,1.0,5.0,4.0,2.0,2.0,3.0,3.4,M3
+93188014595,Jove-Sanz,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,5.0,2.0,5.0,5.0,4.0,4.0,3.0,3.81,M4
+37674796776,Hervás-Oliveras,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,2.0,4.0,4.0,4.0,3.0,2.0,3.0,3.231,M3
+19336982326,"Castillo, Carreras and Santos",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,4.0,4.0,4.0,1.0,5.0,1.0,3.123,M3
+83049022545,"Escribano, Juárez and Rubio",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,3.0,1.0,1.0,4.0,1.0,2.0,2.0,1.79,M2
+93086056173,"Roselló, Pombo and Gordillo",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,5.0,3.0,4.0,5.0,2.0,1.0,5.0,3.048,M3
+24045885159,"Alcolea, Vigil and Calleja",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,4.0,2.0,4.0,3.0,4.0,3.0,3.0,2.408,M2
+65118960390,Sedano Group,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,4.0,2.0,4.0,1.0,1.0,4.0,2.853,M3
+32338546884,"Conesa, Esteban and Mayoral",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,2.0,5.0,1.0,5.0,1.0,5.0,4.0,2.608,M3
+72318114345,Huertas-Gomila,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,2.0,2.0,5.0,2.0,1.0,1.0,2.349,M2
+95974935006,Benítez-Llabrés,SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,2.0,1.0,5.0,1.0,5.0,2.0,5.0,2.849,M3
+2701927636,Tello Group,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,1.0,4.0,3.0,3.0,4.0,5.0,3.0,3.641,M4
+1311698830,Luís-Toledo,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,2.0,4.0,1.0,3.0,3.0,5.0,5.0,2.592,M3
+30925441716,Patiño and Sons,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,5.0,4.0,1.0,4.0,5.0,4.0,2.0,3.29,M3
+29085913753,"Verdú, Uriarte and Falcó",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,3.0,4.0,3.0,5.0,4.0,3.0,3.555,M4
+92401031916,"Clemente, Maestre and Ferrero",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,5.0,4.0,3.0,2.0,5.0,5.0,3.0,3.73,M4
+71673430538,Castillo Inc,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,3.0,5.0,4.0,3.0,1.0,2.0,3.0,3.54,M4
+67389001283,Vera-Aguilera,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,5.0,4.0,5.0,5.0,1.0,1.0,3.204,M3
+27079115647,"Murcia, Bonilla and Zamora",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,1.0,2.0,5.0,2.0,2.0,5.0,3.0,3.22,M3
+59675955457,Toro Ltd,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,2.0,5.0,5.0,2.0,1.0,5.0,3.168,M3
+50580453447,Corominas and Sons,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,4.0,4.0,2.0,5.0,4.0,3.0,3.0,3.685,M4
+32367534786,"Almagro, Arévalo and Suárez",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,5.0,1.0,2.0,4.0,4.0,1.0,2.0,2.096,M2
+98923929040,Tello LLC,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,5.0,2.0,2.0,3.0,2.0,3.0,3.0,2.79,M3
+68026233867,Expósito Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,3.0,4.0,2.0,5.0,5.0,3.0,5.0,3.43,M3
+19195305031,Chamorro-Alfaro,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,4.0,3.0,2.0,2.0,1.0,3.0,2.277,M2
+48683076784,"Moreno, Piña and Lastra",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,3.0,4.0,5.0,3.0,3.0,5.0,2.943,M3
+97958367588,"Bárcena, Águila and Calderón",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,4.0,4.0,3.0,3.0,5.0,4.0,3.0,3.34,M3
+95945374200,"Alberola, Gual and Valenciano",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,4.0,4.0,3.0,2.0,5.0,5.0,3.249,M3
+67729874200,Herranz-Falcó,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,4.0,4.0,3.0,4.0,5.0,3.0,2.0,3.89,M4
+90001199921,"Iglesias, Castillo and Tamarit",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,2.0,3.0,5.0,1.0,1.0,1.0,1.0,4.0,2.36,M2
+73738871310,"Suarez, Aroca and Mariscal",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,2.0,2.0,2.0,1.0,1.0,5.0,3.0,2.56,M3
+29626816573,"Villar, Larrea and Acevedo",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,1.0,2.0,4.0,3.0,3.0,1.0,4.0,1.896,M2
+42949652997,Camino LLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,4.0,1.0,1.0,3.0,1.0,1.0,1.0,2.16,M2
+96650387904,"Ojeda, Ortuño and Uribe",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,4.0,4.0,5.0,1.0,5.0,4.0,3.195,M3
+10867287264,Blasco-Jaume,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,3.0,2.0,3.0,2.0,4.0,4.0,2.727,M3
+23613346025,Bonet Inc,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,2.0,3.0,5.0,3.0,5.0,5.0,5.0,5.0,3.224,M3
+39182315162,Calderon LLC,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,3.0,5.0,1.0,5.0,5.0,4.0,4.0,3.75,M4
+17648172579,"Esteve, Figueroa and Marco",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,4.0,3.0,2.0,4.0,3.0,2.0,5.0,3.443,M3
+77075890023,"Alberola, Navarrete and Robledo",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,1.0,3.0,2.0,2.0,1.0,4.0,5.0,3.256,M3
+7517590429,"Fábregas, Salas and Exposito",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,1.0,4.0,3.0,3.0,4.0,5.0,2.0,3.39,M3
+15052179076,"Alberola, Almansa and Colomer",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,4.0,4.0,5.0,2.0,3.0,3.0,5.0,3.78,M4
+63517785619,Quintanilla Group,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,5.0,4.0,4.0,4.0,5.0,1.0,3.0,3.0,M3
+88230269701,Morcillo Ltd,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,4.0,1.0,2.0,1.0,2.0,1.0,4.0,2.07,M2
+64054853628,Gelabert-Pérez,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,3.0,4.0,4.0,5.0,2.0,2.0,3.0,3.817,M4
+72461413248,Olivares and Sons,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,2.0,1.0,5.0,2.0,3.0,5.0,5.0,3.34,M3
+4899694656,Escalona-Almeida,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,3.0,2.0,3.0,5.0,3.0,3.0,5.0,4.0,3.56,M4
+4837281420,"Sáenz, Aragón and Baquero",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,1.0,5.0,2.0,4.0,3.0,2.0,3.0,3.223,M3
+21023796055,"Armengol, Lladó and Bertrán",SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,4.0,5.0,5.0,1.0,5.0,1.0,4.0,2.616,M3
+32336409031,Rey-Amaya,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,2.0,2.0,4.0,4.0,3.0,4.0,1.0,2.648,M3
+80268572090,"Vergara, Quesada and Izaguirre",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,5.0,2.0,1.0,4.0,5.0,3.0,5.0,2.92,M3
+51096319096,"Rovira, Montaña and Oliver",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,3.0,4.0,2.0,5.0,1.0,1.0,5.0,2.344,M2
+32196225453,"Zaragoza, Bárcena and Sanjuan",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,2.0,3.0,5.0,4.0,1.0,2.0,1.0,3.377,M3
+56186433700,"Zamora, Berrocal and Rodrigo",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,3.0,3.0,2.0,3.0,5.0,5.0,3.0,3.553,M4
+53950162976,Valle-Águila,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,3.0,5.0,2.0,1.0,1.0,3.0,4.0,2.61,M3
+9868635179,"Casanova, Figueras and Perea",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,1.0,3.0,5.0,3.0,4.0,3.0,2.0,2.568,M3
+60725606878,Padilla Ltd,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,2.0,4.0,3.0,4.0,5.0,4.0,2.835,M3
+57668558755,Iniesta and Sons,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,4.0,4.0,3.0,3.0,4.0,5.0,1.0,3.35,M3
+20774118066,"Borrell, Saez and Gelabert",SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,4.0,3.0,4.0,2.0,2.0,5.0,2.0,2.504,M3
+27045901330,Dávila-Caballero,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,2.0,4.0,5.0,3.0,5.0,2.0,3.015,M3
+66777965268,Pareja Ltd,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,2.0,3.0,4.0,5.0,2.0,5.0,2.0,4.0,3.751,M4
+77020219299,Guardiola PLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,5.0,3.0,1.0,1.0,4.0,4.0,1.0,2.0,1.936,M2
+50505354425,"Jimenez, Borrell and Machado",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,3.0,5.0,3.0,1.0,5.0,5.0,3.078,M3
+51241893284,Montserrat Group,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,4.0,2.0,1.0,3.0,2.0,1.0,4.0,3.0,2.673,M3
+55655871895,"Andreu, Solana and Recio",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,3.0,2.0,1.0,1.0,3.0,3.0,2.0,1.552,M2
+23529622830,Gonzalo Ltd,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,5.0,1.0,4.0,3.0,5.0,3.0,5.0,1.0,3.58,M4
+85402376854,Cañizares Group,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,5.0,5.0,3.0,5.0,1.0,1.0,3.0,3.087,M3
+87746321750,"Cerdá, Checa and Chamorro",SEC4,Energía,TE-4,Gran empresa,2025-12-09,3.0,5.0,5.0,4.0,2.0,3.0,2.0,3.0,3.817,M4
+91736832428,"Guillén, Teruel and Román",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,2.0,2.0,4.0,2.0,2.0,4.0,5.0,3.02,M3
+85779555705,Tomas Ltd,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,2.0,2.0,4.0,2.0,2.0,4.0,2.574,M3
+34577892643,Vázquez Ltd,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,1.0,3.0,5.0,1.0,1.0,2.0,1.98,M2
+61332571448,"Roig, Morata and Fonseca",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,3.0,2.0,5.0,3.0,5.0,2.0,2.997,M3
+73029437162,Núñez Inc,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,1.0,3.0,5.0,5.0,1.0,1.0,1.0,2.6,M3
+40616199409,"Juárez, Tenorio and Saez",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,4.0,5.0,2.0,1.0,2.0,4.0,4.0,3.707,M4
+10182957593,Palomares Group,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,4.0,1.0,5.0,2.0,2.0,1.0,3.0,2.981,M3
+26606565339,Gallo and Sons,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,1.0,3.0,3.0,4.0,2.0,4.0,4.0,2.344,M2
+20360550432,"Rivera, Alfaro and Hidalgo",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,1.0,1.0,5.0,1.0,4.0,5.0,1.0,1.92,M2
+26091780388,Alegria-Valentín,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,4.0,3.0,3.0,5.0,3.0,5.0,2.0,2.0,3.74,M4
+28311337774,Perales-Peinado,SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,2.0,1.0,4.0,4.0,3.0,3.0,2.0,2.072,M2
+98944608350,Yuste-Frutos,SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,5.0,1.0,5.0,2.0,5.0,2.0,5.0,2.408,M2
+26804315995,"Dominguez, Corral and Cruz",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,2.0,1.0,2.0,4.0,5.0,5.0,5.0,3.19,M3
+51028359633,"Vara, Alcaraz and Doménech",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,4.0,1.0,3.0,2.0,1.0,4.0,4.0,2.607,M3
+41727595868,Cardona-Canals,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,4.0,1.0,1.0,1.0,2.0,4.0,5.0,2.35,M2
+37934353529,"Pino, González and Tirado",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,5.0,2.0,4.0,5.0,4.0,1.0,2.0,3.663,M4
+8687858961,"Mate, Mayo and Vargas",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,3.0,5.0,3.0,2.0,5.0,5.0,3.537,M4
+88960970916,"Bejarano, Gilabert and Gálvez",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,5.0,4.0,5.0,2.0,5.0,4.0,2.0,3.91,M4
+44872341152,Giner-Arregui,SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,1.0,3.0,2.0,2.0,1.0,5.0,4.0,2.838,M3
+58420931942,Alfonso-Calzada,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,4.0,5.0,3.0,3.0,5.0,2.0,1.0,2.608,M3
+24966503331,Pujol-Colom,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,4.0,5.0,3.0,2.0,1.0,5.0,3.0,3.6,M4
+80970976375,"Macías, Julián and Checa",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,1.0,5.0,4.0,5.0,4.0,1.0,2.565,M3
+58373286195,"Valbuena, Roura and Diez",SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,2.0,1.0,5.0,1.0,5.0,2.0,4.0,2.717,M3
+51479046428,"Mendez, Mariscal and Amat",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,5.0,4.0,3.0,4.0,1.0,3.0,5.0,2.0,3.45,M3
+38763122203,"Casas, Álvarez and Valenzuela",SEC3,Construcción,TE-1,Microempresa,2025-12-09,3.0,1.0,2.0,2.0,2.0,1.0,3.0,1.0,1.592,M2
+69825412096,Quintero LLC,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,5.0,2.0,4.0,5.0,2.0,5.0,3.0,3.685,M4
+9301239672,Corral-Pellicer,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,2.0,2.0,2.0,2.0,2.0,1.0,3.0,1.89,M2
+97888895263,"Nicolau, Fuster and Castellanos",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,4.0,2.0,1.0,5.0,2.0,2.0,2.0,2.53,M3
+25582523437,Rico-Tamayo,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,3.0,3.0,1.0,2.0,1.0,4.0,3.0,2.45,M2
+23053644970,Perera and Sons,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,3.0,1.0,2.0,5.0,3.0,1.0,2.259,M2
+753302544,Mulet and Sons,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,4.0,5.0,2.0,4.0,3.0,2.0,1.0,5.0,3.421,M3
+53828123091,Muro Inc,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,2.0,5.0,4.0,3.0,2.0,2.0,2.475,M2
+44465002756,"Leal, Roldán and Nevado",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,4.0,5.0,1.0,1.0,5.0,5.0,4.0,2.655,M3
+83494541951,"Román, Cuéllar and Díaz",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,4.0,3.0,5.0,2.0,4.0,1.0,5.0,3.498,M1
+40444976372,Bárcena-Puga,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,5.0,2.0,2.0,1.0,2.0,2.0,5.0,1.0,1.976,M2
+17079359412,"Carnero, Carmona and Montoya",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,3.0,3.0,3.0,3.0,4.0,2.0,1.0,2.0,2.52,M3
+15437933022,Calatayud-Nogués,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,3.0,3.0,3.0,3.0,3.0,5.0,2.7,M3
+95859192523,Cepeda-Pérez,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,2.0,3.0,3.0,2.0,3.0,5.0,2.0,5.0,3.201,M3
+55697827190,"Gallardo, Llabrés and Batalla",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,4.0,5.0,4.0,5.0,1.0,3.0,1.0,3.82,M4
+505280832,"Lopez, Palacio and Luís",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,4.0,2.0,2.0,5.0,5.0,5.0,2.0,3.34,M3
+66830859737,Vallejo Group,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,5.0,1.0,2.0,1.0,2.0,4.0,1.0,4.0,1.832,M2
+48888470812,Acuña Ltd,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,3.0,1.0,1.0,3.0,3.0,2.0,1.0,2.06,M2
+49624769841,"Armas, Polo and Ferrándiz",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,2.0,3.0,1.0,5.0,4.0,2.0,2.574,M3
+91155396661,Vigil-Alarcón,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,4.0,5.0,5.0,5.0,5.0,3.0,4.0,4.0,3.68,M4
+10791112345,"Oliver, Garcia and Carnero",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,4.0,5.0,3.0,4.0,2.0,5.0,3.0,1.0,3.641,M4
+75440079642,Girona-Pintor,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,5.0,4.0,5.0,4.0,1.0,1.0,4.0,3.438,M3
+12777876546,"Menéndez, Soto and Ferrándiz",SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,3.0,3.0,2.0,5.0,5.0,3.0,5.0,3.949,M4
+2750850651,"Manso, Diaz and Grau",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,5.0,2.0,5.0,1.0,4.0,2.0,4.0,3.179,M3
+54021259007,Quintero-Jaume,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,3.0,4.0,5.0,2.0,3.0,4.0,2.961,M3
+80402219684,Miranda-Angulo,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,5.0,3.0,4.0,1.0,5.0,2.0,4.0,3.06,M3
+43712564116,"Acedo, Valverde and Montaña",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,5.0,4.0,1.0,2.0,2.0,4.0,2.907,M3
+30738095483,Lerma LLC,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,1.0,2.0,3.0,4.0,1.0,5.0,2.0,2.248,M2
+57728375193,Gimeno-Pedro,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,4.0,2.0,1.0,5.0,3.0,5.0,4.0,3.26,M3
+47528699055,Baró-Ballesteros,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,1.0,3.0,5.0,5.0,5.0,4.0,2.826,M3
+3840791086,"Dominguez, Arenas and Santos",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,5.0,2.0,1.0,3.0,4.0,3.0,2.916,M3
+26641050965,Grau-Franco,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,2.0,1.0,1.0,2.0,5.0,5.0,2.826,M3
+71129596368,"Nebot, Oliva and Ros",SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,5.0,1.0,3.0,3.0,4.0,4.0,5.0,3.388,M3
+40880174030,"Perea, Reig and Mena",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,1.0,2.0,5.0,5.0,1.0,2.0,5.0,3.52,M4
+27898706842,Cabañas-Simó,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,4.0,3.0,1.0,2.0,4.0,5.0,2.736,M3
+35602835800,Terrón LLC,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,1.0,1.0,4.0,2.0,2.0,5.0,5.0,3.168,M3
+74325256119,Díez LLC,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,3.0,1.0,5.0,1.0,1.0,2.0,4.0,2.0,2.56,M3
+53487044445,Mendoza Inc,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,2.0,5.0,1.0,2.0,3.0,1.0,2.412,M2
+82281109950,Neira Ltd,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,3.0,2.0,1.0,1.0,3.0,4.0,2.385,M2
+90398869475,"Otero, Perera and Castejón",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,2.0,4.0,2.0,1.0,4.0,1.0,4.0,3.0,2.349,M2
+57234885601,Juan Ltd,SEC4,Energía,TE-1,Microempresa,2025-12-09,5.0,4.0,4.0,3.0,1.0,3.0,5.0,5.0,2.936,M3
+68510343481,"Tirado, Gelabert and Flor",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,2.0,4.0,3.0,4.0,1.0,5.0,3.0,2.456,M2
+75799774044,Gracia-Vilar,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,4.0,2.0,3.0,3.0,4.0,3.0,1.0,2.328,M2
+23028712756,Ferreras LLC,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,3.0,3.0,3.0,1.0,5.0,5.0,3.0,3.828,M4
+76837593920,Prada-Fuster,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,2.0,4.0,3.0,2.0,4.0,3.0,1.0,3.311,M3
+46375240646,Suarez-Sevilla,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,4.0,5.0,2.0,4.0,5.0,5.0,2.0,3.93,M4
+34946482892,Guzman LLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,3.0,1.0,4.0,2.0,5.0,5.0,4.0,4.0,2.752,M3
+41119959069,"Pavón, Cazorla and Galvez",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,1.0,3.0,2.0,2.0,4.0,4.0,1.0,2.421,M2
+18867023339,Bayona Group,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,5.0,5.0,5.0,1.0,4.0,4.0,3.0,3.272,M3
+72302973481,Corominas Ltd,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,3.0,5.0,3.0,3.0,4.0,4.0,1.0,5.0,3.63,M4
+37505553656,Losada PLC,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,4.0,5.0,3.0,2.0,1.0,3.0,4.0,3.45,M3
+39127510643,"Arjona, Castelló and Crespo",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,1.0,3.0,1.0,2.0,4.0,4.0,2.0,2.739,M3
+52222188024,"Coll, Montaña and Nebot",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,4.0,2.0,3.0,2.0,2.0,3.0,3.0,2.81,M3
+46887617155,Morcillo Group,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,5.0,1.0,5.0,1.0,4.0,5.0,2.745,M3
+26183356011,"Díaz, Pujadas and Requena",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,3.0,4.0,5.0,5.0,2.0,5.0,2.0,3.72,M4
+53691266955,Macias-Garmendia,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,2.0,4.0,2.0,5.0,4.0,5.0,4.0,3.949,M4
+94397790425,Ibarra-Pablo,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,5.0,2.0,5.0,1.0,3.0,3.0,2.0,2.208,M2
+93465700433,Pi PLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,4.0,4.0,5.0,4.0,4.0,5.0,5.0,4.32,M4
+58794599153,Guerra Inc,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,3.0,4.0,3.0,5.0,1.0,2.0,5.0,3.905,M4
+33711378761,"Macías, Osorio and Bartolomé",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,1.0,1.0,4.0,3.0,2.0,1.0,4.0,2.187,M2
+91101563249,Riquelme LLC,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,3.0,2.0,3.0,3.0,2.0,4.0,2.79,M3
+51772408205,Belda LLC,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,5.0,1.0,3.0,4.0,3.0,2.0,3.0,2.77,M3
+9181659759,Sanabria-Talavera,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,3.0,3.0,2.0,5.0,2.0,3.0,1.0,2.28,M2
+18881594223,Castrillo Inc,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,3.0,5.0,3.0,2.0,3.0,2.0,4.0,3.245,M3
+59337746266,"Sacristán, Fabregat and Ríos",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,2.0,2.0,4.0,4.0,3.0,4.0,2.0,3.608,M4
+44394877874,"Lozano, Infante and Castell",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,5.0,5.0,4.0,4.0,1.0,5.0,2.0,3.85,M4
+27000977228,"Aznar, Pellicer and Cantón",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,4.0,5.0,1.0,4.0,3.0,1.0,4.0,3.03,M3
+64389772527,Hervia-Montaña,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,5.0,4.0,1.0,1.0,5.0,4.0,4.0,2.384,M2
+35826735699,Saura-Blanes,SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,3.0,4.0,5.0,5.0,2.0,3.0,2.0,2.64,M3
+70599190404,"Osuna, Bou and Priego",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,1.0,5.0,2.0,2.0,3.0,3.0,4.0,3.0,3.124,M3
+20968896038,Carpio-Polo,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,2.0,5.0,1.0,2.0,1.0,3.0,2.196,M2
+55882318979,Echevarría-Pla,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,1.0,4.0,2.0,2.0,1.0,1.0,1.0,2.651,M3
+96163918643,Aguiló Ltd,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,4.0,1.0,2.0,5.0,1.0,4.0,2.367,M2
+7984925239,Ferrando and Sons,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,3.0,4.0,5.0,1.0,4.0,5.0,1.0,3.18,M3
+37974140071,Miguel-Benitez,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,3.0,2.0,3.0,2.0,1.0,5.0,5.0,4.0,3.377,M3
+80801075310,Bauzà-Baeza,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,4.0,4.0,2.0,2.0,4.0,2.0,3.0,2.24,M2
+79686145412,Tenorio Inc,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,5.0,2.0,1.0,4.0,4.0,4.0,1.0,2.112,M2
+96226360659,Baeza LLC,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,1.0,2.0,5.0,2.0,2.0,1.0,1.899,M2
+13851301617,Barbero-Piñeiro,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,4.0,2.0,1.0,2.0,4.0,4.0,2.898,M3
+55933048272,Verdugo LLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,4.0,1.0,4.0,2.0,4.0,2.0,3.0,4.0,2.536,M3
+64660672950,"Salamanca, Cordero and Moliner",SEC4,Energía,TE-1,Microempresa,2025-12-09,5.0,4.0,5.0,2.0,4.0,2.0,2.0,2.0,2.728,M3
+13548766219,Puerta-Alcázar,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,2.0,4.0,3.0,3.0,4.0,1.0,5.0,5.0,3.087,M3
+54005918531,"Estévez, Aguirre and Haro",SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,2.0,3.0,1.0,1.0,4.0,3.0,4.0,1.832,M2
+2620623320,"Ferrero, Ferrández and Cabeza",SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,2.0,2.0,3.0,2.0,1.0,5.0,2.0,2.53,M3
+17718271972,Navarrete-Orozco,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,3.0,4.0,1.0,4.0,2.0,4.0,3.0,3.333,M3
+40875079497,Menendez-Gimeno,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,2.0,2.0,4.0,4.0,2.0,5.0,1.0,3.1,M3
+81911709971,Ropero and Sons,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,1.0,2.0,4.0,3.0,5.0,2.0,1.0,3.0,2.392,M2
+19358658891,Gelabert LLC,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,1.0,4.0,5.0,5.0,3.0,3.0,3.0,2.976,M3
+45627624534,Cabo Ltd,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,3.0,1.0,2.0,3.0,4.0,3.0,2.403,M2
+50229083895,"Peláez, Oliva and Esteve",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,2.0,1.0,2.0,5.0,4.0,1.0,5.0,2.43,M2
+54690470190,Alberdi LLC,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,2.0,5.0,1.0,3.0,3.0,5.0,4.0,2.728,M3
+25135531267,Tudela Ltd,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,4.0,1.0,3.0,3.0,3.0,4.0,1.0,2.74,M3
+50636377663,Expósito Group,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,1.0,2.0,4.0,4.0,2.0,1.0,1.0,1.0,1.992,M2
+36805034991,Peña Group,SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,4.0,3.0,5.0,3.0,3.0,5.0,2.0,2.72,M3
+45365925394,"Coll, Trillo and Bernat",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,1.0,5.0,3.0,1.0,5.0,4.0,4.0,3.531,M4
+1939098831,Martín Group,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,4.0,1.0,4.0,3.0,4.0,3.0,3.0,3.0,2.648,M3
+41552124796,Tenorio-Jordán,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,4.0,2.0,1.0,1.0,5.0,3.0,1.0,1.0,2.31,M2
+65309959600,Valbuena-Belda,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,4.0,4.0,5.0,4.0,2.0,3.0,4.0,3.784,M4
+40070065747,Caparrós and Sons,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,2.0,2.0,2.0,4.0,3.0,2.0,5.0,2.4,M2
+61142421080,Arellano-Rivera,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,2.0,4.0,1.0,2.0,4.0,2.0,3.0,2.673,M3
+39624938981,Ortiz-Belda,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,3.0,4.0,1.0,4.0,3.0,2.0,5.0,3.377,M3
+94765651266,Teruel Group,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,3.0,4.0,1.0,2.0,3.0,5.0,2.0,2.62,M3
+49104826699,Crespi Inc,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,5.0,4.0,5.0,5.0,1.0,3.0,2.0,4.4,M4
+73308194185,Checa-Serna,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,3.0,2.0,5.0,2.0,1.0,2.0,2.0,2.83,M3
+6989090572,Amor-Ortuño,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,3.0,3.0,3.0,5.0,2.0,3.0,3.0,2.784,M3
+52113312421,"Arévalo, Gual and Campoy",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,5.0,3.0,2.0,2.0,4.0,5.0,3.0,2.0,3.08,M3
+30878949852,Barco Group,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,4.0,1.0,5.0,1.0,2.0,4.0,5.0,1.0,2.304,M2
+87882601426,Verdú Inc,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,2.0,2.0,1.0,2.0,4.0,1.0,1.674,M2
+72584462093,"Segura, Pombo and Ribera",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,4.0,5.0,1.0,3.0,5.0,2.0,5.0,3.971,M4
+5618634130,Almansa-Moya,SEC4,Energía,TE-1,Microempresa,2025-12-09,3.0,2.0,2.0,3.0,1.0,3.0,3.0,2.0,1.848,M2
+64352193305,Ferrera PLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,4.0,2.0,5.0,5.0,1.0,1.0,4.0,3.34,M3
+12418712702,Rivera-Ibañez,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,5.0,5.0,1.0,4.0,2.0,5.0,3.645,M4
+35873054157,Tena-Alcalde,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,1.0,4.0,5.0,1.0,3.0,2.0,2.0,4.0,2.511,M3
+59668474171,Perelló Ltd,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,5.0,1.0,3.0,4.0,5.0,2.0,2.394,M2
+1200822938,Granados and Sons,SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,5.0,1.0,1.0,5.0,3.0,4.0,2.0,1.984,M2
+16757602394,Falcón Ltd,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,5.0,5.0,2.0,4.0,2.0,4.0,2.952,M3
+78982462447,Atienza-Becerra,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,4.0,4.0,4.0,5.0,3.0,4.0,5.0,3.717,M4
+24574474477,Prats Group,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,5.0,4.0,3.0,3.0,4.0,1.0,1.0,3.223,M3
+85861899590,Becerra-Lucas,SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,3.0,3.0,3.0,2.0,1.0,1.0,5.0,2.926,M3
+45366777245,Cuesta-Quiroga,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,1.0,1.0,4.0,1.0,5.0,4.0,2.196,M2
+6725000692,Lasa PLC,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,4.0,1.0,2.0,5.0,1.0,5.0,2.0,2.55,M3
+26627781573,Donoso-Sebastián,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,2.0,3.0,1.0,5.0,2.0,2.0,4.0,2.706,M3
+32702654050,Diéguez Group,SEC4,Energía,TE-1,Microempresa,2025-12-09,3.0,2.0,5.0,2.0,2.0,5.0,4.0,5.0,2.704,M3
+34093032348,Guzman and Sons,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,5.0,5.0,4.0,3.0,2.0,5.0,4.0,3.0,3.79,M4
+13119008167,"Villaverde, Alemán and Cantero",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,4.0,1.0,2.0,5.0,5.0,5.0,2.853,M3
+98972386593,Salom Ltd,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,1.0,2.0,3.0,2.0,4.0,2.0,4.0,2.684,M3
+57776527275,"Millán, Bernad and Mínguez",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,5.0,1.0,4.0,3.0,2.0,1.0,3.0,3.047,M3
+37710585524,Zaragoza-Bueno,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,2.0,5.0,4.0,4.0,5.0,1.0,4.0,2.0,3.59,M4
+16620619929,"Larrañaga, Domingo and Núñez",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,2.0,3.0,2.0,2.0,2.0,2.0,1.0,2.12,M2
+90674110655,Batalla LLC,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,3.0,3.0,3.0,4.0,1.0,1.0,2.196,M2
+32311385563,Castillo PLC,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,4.0,4.0,1.0,2.0,2.0,3.0,4.0,2.7,M3
+17959164586,"Martin, Amat and Moliner",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,3.0,1.0,4.0,2.0,5.0,5.0,5.0,2.648,M3
+57334621166,Duarte Group,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,2.0,4.0,1.0,4.0,3.0,1.0,2.367,M2
+66100644468,Zorrilla LLC,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,2.0,2.0,4.0,1.0,4.0,2.0,2.0,1.992,M2
+33638684478,Teruel-Arranz,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,4.0,3.0,1.0,2.0,3.0,5.0,3.114,M3
+42354217130,Luján-Estévez,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,1.0,5.0,5.0,5.0,4.0,1.0,5.0,3.96,M4
+41358091334,"Hoz, Chico and Lobo",SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,2.0,3.0,1.0,2.0,1.0,1.0,3.0,1.712,M2
+9933622780,Cordero-Diego,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,3.0,4.0,3.0,1.0,4.0,4.0,2.736,M3
+96255488225,"Hernandez, Pedrero and Cabezas",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,1.0,1.0,4.0,5.0,2.0,2.0,1.0,3.0,2.288,M2
+24141470459,Carlos-Oliva,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,3.0,3.0,4.0,5.0,5.0,4.0,3.141,M3
+65651245567,Bonilla Group,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,5.0,4.0,3.0,5.0,4.0,3.0,3.231,M3
+62419143442,Corominas Inc,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,5.0,5.0,1.0,5.0,3.0,1.0,3.312,M3
+66546120142,Camino and Sons,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,5.0,4.0,2.0,5.0,5.0,3.0,4.0,4.136,M4
+8869864103,Trillo Inc,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,5.0,1.0,3.0,1.0,2.0,3.0,1.0,1.936,M2
+39064152172,Adán-Calderon,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,2.0,5.0,4.0,1.0,3.0,4.0,3.0,3.46,M3
+96187190787,Montesinos-Huertas,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,1.0,1.0,4.0,4.0,4.0,4.0,3.0,3.41,M3
+10861664208,Escudero-Pinilla,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,3.0,1.0,3.0,1.0,3.0,3.0,2.142,M2
+28513561725,"Barrio, Barrio and Verdú",SEC4,Energía,TE-1,Microempresa,2025-12-09,5.0,5.0,2.0,3.0,1.0,1.0,5.0,5.0,2.64,M3
+27959590383,Zamora Group,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,2.0,4.0,5.0,3.0,1.0,3.0,5.0,2.848,M3
+93168998783,Ramón-Olivera,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,5.0,3.0,1.0,4.0,3.0,1.0,1.0,2.4,M2
+65603687865,"Blasco, Nevado and Calvet",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,3.0,4.0,4.0,3.0,5.0,4.0,2.0,3.69,M4
+99147351793,Lopez-Garriga,SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,4.0,1.0,1.0,3.0,1.0,5.0,2.0,2.299,M2
+62270553227,Zurita LLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,3.0,2.0,4.0,1.0,5.0,1.0,4.0,2.85,M3
+43458618875,"Quiroga, Sánchez and Pelayo",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,5.0,1.0,1.0,5.0,5.0,3.0,2.0,2.56,M3
+52740484134,Codina LLC,SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,1.0,1.0,3.0,1.0,4.0,3.0,2.0,2.156,M2
+45016780700,Garcia Group,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,1.0,3.0,1.0,1.0,3.0,4.0,3.0,2.244,M2
+29949087288,Lorenzo-Robledo,SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,5.0,5.0,2.0,3.0,3.0,2.0,5.0,2.576,M3
+65793024724,"Cal, Blasco and Pedrero",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,5.0,5.0,5.0,2.0,2.0,2.0,3.0,3.0,2.768,M3
+16169524398,"Benitez, Ochoa and Solís",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,4.0,1.0,4.0,2.0,3.0,4.0,1.0,2.36,M2
+34964769743,Piña-Ródenas,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,5.0,3.0,5.0,2.0,4.0,4.0,2.0,1.0,3.4,M3
+41425678968,Mendoza Group,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,5.0,3.0,1.0,4.0,4.0,1.0,3.0,2.907,M3
+26370955239,"Carbó, Armas and Asenjo",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,5.0,3.0,4.0,5.0,2.0,4.0,3.0,3.54,M4
+49547006774,Ariza PLC,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,1.0,2.0,2.0,1.0,2.0,3.0,1.0,2.387,M2
+70154040840,Andres-Castellanos,SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,4.0,1.0,1.0,2.0,2.0,2.0,4.0,1.848,M2
+34947248897,Bayón-Mosquera,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,4.0,3.0,5.0,1.0,4.0,3.0,1.0,3.09,M3
+211086172,Nebot-Amor,SEC4,Energía,TE-1,Microempresa,2025-12-09,5.0,3.0,1.0,4.0,5.0,3.0,3.0,3.0,2.704,M3
+39211193454,Collado-Carranza,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,4.0,3.0,2.0,5.0,2.0,1.0,4.0,2.52,M3
+64146391069,"Hernandez, Lumbreras and Borrego",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,1.0,3.0,4.0,5.0,2.0,4.0,1.0,3.421,M3
+39980863778,Saavedra-Calzada,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,1.0,5.0,4.0,5.0,3.0,3.0,2.0,4.059,M4
+72496562391,"Parejo, Adán and Casanovas",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,5.0,4.0,4.0,5.0,4.0,4.0,3.717,M4
+5271751044,Mateos PLC,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,1.0,4.0,5.0,3.0,3.0,3.0,2.664,M3
+31270809802,"Mancebo, Palomino and Pedrosa",SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,4.0,2.0,2.0,5.0,3.0,4.0,1.0,2.56,M3
+91327827044,"Olivares, Carro and Azorin",SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,4.0,4.0,1.0,5.0,3.0,2.0,1.0,2.088,M2
+91243600725,"Pedrero, Herrero and Gimenez",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,1.0,3.0,4.0,1.0,5.0,4.0,1.0,2.74,M3
+47365188134,Parejo and Sons,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,1.0,5.0,1.0,5.0,3.0,5.0,2.0,3.08,M3
+2450015542,"Nogués, Salom and Lloret",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,5.0,2.0,2.0,3.0,1.0,4.0,2.619,M3
+73812126222,Plana-Mayol,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,1.0,4.0,3.0,4.0,1.0,4.0,3.0,3.113,M3
+76329800003,Bou and Sons,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,3.0,2.0,3.0,2.0,5.0,3.0,2.655,M3
+64726046424,Morell-Arana,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,4.0,4.0,5.0,1.0,3.0,3.0,3.0,3.47,M3
+81286265944,Ramis-Ibañez,SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,4.0,5.0,4.0,1.0,5.0,1.0,3.0,2.488,M2
+63193593230,"Carrera, Correa and Alcázar",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,4.0,5.0,4.0,1.0,2.0,1.0,1.0,2.92,M3
+29438643512,"Rocamora, Soto and Borrás",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,2.0,3.0,5.0,5.0,5.0,3.0,3.0,5.0,3.79,M4
+60585714699,"Pacheco, Gomila and Cobos",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,1.0,3.0,3.0,1.0,1.0,4.0,2.448,M2
+97998051215,Martí-Cadenas,SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,5.0,2.0,2.0,4.0,2.0,2.0,4.0,2.948,M3
+38825929238,Doménech and Sons,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,2.0,4.0,3.0,2.0,4.0,1.0,5.0,5.0,2.488,M2
+20193256290,"Villar, Bayo and Alemany",SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,3.0,2.0,3.0,2.0,2.0,1.0,5.0,1.92,M2
+79379683058,Fabregat PLC,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,5.0,5.0,4.0,2.0,1.0,5.0,2.0,3.096,M3
+18165929182,Acosta-Tamarit,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,5.0,2.0,5.0,1.0,1.0,1.0,5.0,3.0,M3
+83296337630,"Yuste, Cuesta and Isern",SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,1.0,2.0,4.0,4.0,3.0,5.0,5.0,3.894,M4
+92352227230,Castellanos and Sons,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,1.0,3.0,1.0,5.0,2.0,5.0,2.0,2.62,M3
+90075703738,"Esteve, Flores and Bosch",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,4.0,2.0,5.0,3.0,1.0,2.0,2.493,M1
+96671969169,Rodriguez-Acero,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,3.0,5.0,5.0,2.0,5.0,4.0,3.0,4.169,M4
+16746747315,Piquer-Quintanilla,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,4.0,1.0,3.0,2.0,1.0,1.0,2.0,1.0,2.079,M2
+81937492961,"Palomo, Ibáñez and Mendez",SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,4.0,5.0,5.0,2.0,1.0,5.0,4.0,2.896,M3
+67338515780,"Pineda, Bayo and Castells",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,3.0,5.0,3.0,5.0,5.0,2.0,3.0,3.54,M4
+27540451760,Oliver Inc,SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,2.0,3.0,1.0,2.0,4.0,4.0,3.0,1.832,M2
+61218093358,"Casado, Amador and Perera",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,1.0,2.0,5.0,3.0,3.0,3.0,4.0,2.826,M3
+76131348297,"Rosell, Soria and Toledo",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,5.0,5.0,2.0,3.0,5.0,5.0,4.0,4.04,M4
+79232478305,Armas-Ramis,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,4.0,3.0,5.0,5.0,1.0,1.0,3.078,M3
+76568563229,Aragonés Inc,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,2.0,4.0,3.0,1.0,2.0,4.0,3.0,3.0,2.59,M3
+72759210374,"Escalona, Barberá and Mínguez",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,1.0,5.0,5.0,3.0,1.0,3.0,4.0,3.43,M3
+70810632908,Cabeza Ltd,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,3.0,4.0,1.0,5.0,3.0,5.0,5.0,3.64,M4
+6098013703,Iñiguez-Cortina,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,3.0,4.0,2.0,2.0,3.0,1.0,2.0,2.4,M2
+36850037854,Laguna Ltd,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,1.0,5.0,3.0,2.0,2.0,5.0,5.0,3.993,M4
+65472847629,"Carranza, Barriga and Manzanares",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,3.0,4.0,3.0,4.0,3.0,2.0,5.0,3.49,M3
+16998453264,Benet-Alba,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,4.0,1.0,1.0,5.0,4.0,3.0,4.0,5.0,3.663,M4
+95695329903,Esteve LLC,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,3.0,3.0,5.0,2.0,5.0,5.0,1.0,3.575,M4
+36624616365,Peláez-Arce,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,4.0,5.0,2.0,2.0,3.0,2.0,2.952,M3
+71544013288,Casas-Pulido,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,3.0,4.0,5.0,3.0,5.0,3.0,3.096,M3
+63706819916,"Arribas, Lozano and Sarabia",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,4.0,1.0,5.0,2.0,4.0,5.0,3.0,4.0,3.828,M4
+28387822388,Quintero Group,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,5.0,3.0,2.0,3.0,5.0,4.0,2.0,3.26,M3
+23177480776,"Fuentes, Berenguer and Ribes",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,3.0,5.0,3.0,2.0,4.0,2.0,1.0,4.0,2.92,M3
+7290612547,"Azcona, Alberto and Ferrández",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,2.0,4.0,2.0,4.0,4.0,3.0,5.0,3.61,M4
+24705166740,"Almeida, Haro and Fabregat",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,4.0,4.0,4.0,5.0,4.0,4.0,5.0,3.726,M4
+36866594360,Catalá-Solé,SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,5.0,2.0,4.0,1.0,4.0,1.0,4.0,3.278,M3
+84321515236,Hernando-Oliver,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,4.0,2.0,2.0,1.0,1.0,3.0,1.0,1.72,M2
+46244909907,"Guerra, Ribera and Peral",SEC4,Energía,TE-4,Gran empresa,2025-12-09,5.0,4.0,3.0,5.0,5.0,5.0,1.0,4.0,4.433,M4
+32105213012,Cerro-Zabaleta,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,3.0,1.0,4.0,2.0,2.0,3.0,4.0,2.128,M2
+84887683656,Adán-Águila,SEC4,Energía,TE-4,Gran empresa,2025-12-09,5.0,5.0,1.0,1.0,5.0,4.0,2.0,3.0,3.267,M3
+46986778322,"Samper, Ricart and Hoz",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,1.0,1.0,2.0,1.0,1.0,5.0,1.0,2.11,M2
+7717176555,"Valencia, Pedro and Casanova",SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,3.0,1.0,2.0,1.0,1.0,5.0,2.0,1.504,M2
+86984436656,"Sandoval, Dominguez and Armengol",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,2.0,2.0,2.0,5.0,3.0,2.0,2.0,2.24,M2
+28442078431,"Río, Trujillo and Naranjo",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,2.0,5.0,4.0,5.0,5.0,3.0,2.0,4.422,M4
+61928341220,Uriarte-Lillo,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,2.0,4.0,2.0,3.0,4.0,1.0,1.0,2.511,M3
+35019962964,"Quiroga, Patiño and Berenguer",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,3.0,3.0,2.0,3.0,2.0,1.0,5.0,2.65,M3
+40650780750,"Chacón, Dueñas and Buendía",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,3.0,5.0,4.0,4.0,3.0,4.0,2.0,3.79,M4
+30514048954,Seco-Rosa,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,2.0,1.0,2.0,1.0,1.0,4.0,4.0,1.824,M2
+56184089510,Gómez-Pavón,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,1.0,3.0,3.0,5.0,3.0,2.0,1.0,2.827,M3
+54840268535,"Lerma, Cabrero and Casanova",SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,5.0,5.0,4.0,5.0,3.0,5.0,1.0,4.235,M4
+64403817399,Sanjuan LLC,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,4.0,4.0,4.0,4.0,2.0,4.0,2.0,4.18,M4
+92993948170,Vall Group,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,5.0,1.0,4.0,3.0,5.0,2.0,2.0,2.152,M2
+76086284540,Riba PLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,1.0,5.0,5.0,4.0,4.0,4.0,1.0,3.45,M3
+91784074246,Zamorano Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,3.0,3.0,3.0,4.0,2.0,4.0,3.0,2.83,M3
+58810224540,Coll-Montes,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,2.0,5.0,2.0,3.0,3.0,1.0,4.0,2.73,M3
+2093836960,"Mascaró, Ayllón and Franco",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,4.0,3.0,5.0,5.0,3.0,3.0,4.0,3.264,M3
+48807699898,Checa Ltd,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,1.0,2.0,5.0,5.0,3.0,4.0,2.538,M3
+75158494708,"Quintanilla, Yuste and Barón",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,1.0,1.0,5.0,3.0,4.0,3.0,4.0,3.135,M3
+96688989814,Jove LLC,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,5.0,2.0,5.0,2.0,4.0,3.0,3.528,M4
+49483566780,Alarcón Ltd,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,1.0,1.0,5.0,3.0,1.0,2.0,2.0,2.4,M2
+70656305153,Lorenzo PLC,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,2.0,4.0,4.0,3.0,1.0,2.0,2.637,M3
+58449004470,Tirado PLC,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,2.0,2.0,5.0,5.0,2.0,2.0,4.0,3.234,M3
+62856331051,"Rincón, Benavent and Agustí",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,5.0,5.0,2.0,4.0,5.0,2.0,2.0,3.575,M4
+84967416135,"Viña, Lopez and Piquer",SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,4.0,5.0,5.0,2.0,4.0,5.0,4.0,3.016,M3
+94440657754,"Perez, Prats and Sales",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,2.0,3.0,1.0,1.0,2.0,5.0,2.0,2.448,M2
+9952611481,"Calleja, Figueras and Montaña",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,1.0,4.0,2.0,4.0,1.0,2.0,2.0,2.0,2.431,M2
+80042931043,Blasco-Perez,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,3.0,5.0,2.0,3.0,2.0,2.0,2.529,M3
+18812066094,"Atienza, Agullo and Pol",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,3.0,2.0,5.0,2.0,1.0,2.0,2.0,1.0,2.51,M3
+44135819203,Fernández-Montalbán,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,4.0,2.0,1.0,2.0,2.0,1.0,1.0,2.0,1.464,M1
+29354634101,Sáenz-Rincón,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,4.0,2.0,4.0,5.0,4.0,5.0,3.258,M3
+55503943760,Moreno-Conde,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,3.0,2.0,1.0,3.0,5.0,2.0,4.0,2.89,M3
+29914233217,"Balaguer, Alfaro and Dominguez",SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,1.0,4.0,2.0,1.0,2.0,5.0,5.0,2.224,M2
+82079143392,Cortes-Pagès,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,4.0,4.0,5.0,5.0,5.0,4.0,4.0,4.708,M5
+88293723730,"Laguna, Echeverría and Peiró",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,3.0,1.0,4.0,3.0,3.0,3.0,5.0,3.05,M3
+12353270865,Gonzalo-Royo,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,2.0,2.0,4.0,2.0,4.0,1.0,1.0,1.92,M2
+5077821194,Marí-Carranza,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,5.0,2.0,5.0,1.0,1.0,5.0,2.0,3.652,M4
+80262104291,Tomé Group,SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,3.0,2.0,1.0,1.0,4.0,4.0,4.0,2.816,M3
+49870713683,Jimenez-Porras,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,4.0,3.0,3.0,5.0,2.0,1.0,5.0,2.56,M3
+35545488147,Moraleda-Amaya,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,4.0,4.0,2.0,1.0,4.0,1.0,2.0,2.313,M2
+74089048785,"Redondo, Morales and Garcés",SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,2.0,3.0,3.0,2.0,1.0,3.0,2.0,1.824,M2
+81448248391,Corominas PLC,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,4.0,5.0,3.0,1.0,3.0,5.0,2.0,3.06,M3
+93160789328,"Hervia, Ferrándiz and Pujol",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,2.0,3.0,1.0,4.0,1.0,3.0,1.0,1.917,M2
+84475617475,Ugarte PLC,SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,1.0,3.0,2.0,5.0,2.0,5.0,3.0,3.113,M3
+74981058403,"Esteban, Roma and Valenciano",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,2.0,2.0,1.0,4.0,1.0,2.0,1.0,2.043,M2
+46114029365,"Márquez, Ponce and Montesinos",SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,4.0,1.0,2.0,4.0,4.0,5.0,1.0,2.408,M2
+96585977602,Larrañaga-Maestre,SEC3,Construcción,TE-1,Microempresa,2025-12-09,3.0,2.0,4.0,1.0,4.0,5.0,2.0,3.0,2.328,M2
+20570156012,Pascual-Soriano,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,1.0,1.0,1.0,5.0,1.0,5.0,5.0,2.97,M3
+49968117799,"Arroyo, Oliva and Manso",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,2.0,5.0,3.0,3.0,1.0,4.0,2.0,2.82,M3
+37089410336,Vallés-Ribera,SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,3.0,1.0,4.0,5.0,2.0,1.0,2.0,2.136,M2
+40031331024,Almagro PLC,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,4.0,3.0,1.0,3.0,4.0,5.0,2.0,2.84,M3
+27263274422,Garrido Inc,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,1.0,2.0,1.0,1.0,4.0,5.0,5.0,2.27,M2
+83145015539,Mesa Ltd,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,3.0,3.0,3.0,2.0,1.0,4.0,3.0,2.85,M3
+73407586529,Salgado-Vargas,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,3.0,2.0,2.0,2.0,1.0,1.0,2.0,1.827,M2
+15442466469,Morante PLC,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,4.0,3.0,1.0,3.0,5.0,2.0,1.0,2.58,M3
+70934608546,Rodriguez Group,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,3.0,1.0,4.0,2.0,3.0,2.0,2.511,M3
+25941604305,"Nicolás, Vicente and Villar",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,3.0,5.0,4.0,4.0,4.0,4.0,4.0,2.992,M3
+52127068024,Poza LLC,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,2.0,2.0,3.0,3.0,4.0,2.0,2.574,M3
+18198617964,"Roldán, Montaña and Cózar",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,4.0,3.0,2.0,3.0,1.0,2.0,4.0,3.0,2.104,M2
+10301709066,Ropero LLC,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,1.0,4.0,3.0,3.0,2.0,3.0,3.0,2.772,M3
+57711583400,Gibert-Melero,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,1.0,3.0,4.0,3.0,5.0,5.0,2.0,2.92,M3
+35701551081,Serrano LLC,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,3.0,1.0,4.0,1.0,3.0,2.0,2.331,M2
+42784597612,"Morales, Blázquez and Campoy",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,4.0,1.0,4.0,2.0,2.0,3.0,1.0,1.808,M2
+48895586445,Hervia and Sons,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,4.0,4.0,2.0,1.0,5.0,3.0,2.0,2.144,M2
+61832786740,Ferrero PLC,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,4.0,4.0,5.0,5.0,3.0,2.0,3.0,5.0,3.336,M3
+1727576998,"Pizarro, Carpio and Girón",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,2.0,1.0,1.0,1.0,3.0,1.0,4.0,1.8,M2
+97495076044,"Mulet, Jordán and Ibarra",SEC4,Energía,TE-1,Microempresa,2025-12-09,4.0,2.0,1.0,5.0,1.0,3.0,3.0,3.0,2.192,M2
+51330385546,Lobato-Tomas,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,4.0,1.0,3.0,4.0,4.0,3.0,2.0,3.465,M3
+42636290598,Requena LLC,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,2.0,3.0,5.0,5.0,4.0,5.0,1.0,3.45,M3
+61948144748,Cobo-Casals,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,5.0,5.0,4.0,3.0,5.0,4.0,1.0,3.176,M3
+1435474737,"Sola, Pera and Hervás",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,1.0,5.0,2.0,5.0,5.0,4.0,5.0,2.704,M3
+20657331860,Milla-Anaya,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,3.0,1.0,3.0,5.0,4.0,4.0,3.0,3.0,3.63,M4
+54367688559,Frías Inc,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,2.0,4.0,3.0,2.0,2.0,5.0,2.0,2.439,M2
+98042819120,Torre-Abellán,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,5.0,5.0,2.0,1.0,2.0,3.0,3.195,M3
+99293508499,Almansa-Múñiz,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,4.0,1.0,3.0,3.0,3.0,4.0,3.0,2.74,M3
+27207010751,"Egea, Taboada and Alvarado",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,4.0,2.0,4.0,4.0,5.0,3.0,2.0,3.41,M3
+2995008856,Santamaría LLC,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,4.0,5.0,1.0,2.0,5.0,1.0,5.0,2.584,M3
+40519173205,"Alfaro, Córdoba and Barbero",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,2.0,5.0,1.0,2.0,3.0,2.0,2.0,2.41,M2
+27814940845,Millán Group,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,3.0,5.0,1.0,1.0,2.0,2.0,1.0,4.0,2.354,M2
+29824886647,Maestre-Torralba,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,2.0,2.0,4.0,2.0,5.0,1.0,2.232,M2
+49739630968,"Lloret, Batalla and Carro",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,2.0,1.0,3.0,3.0,3.0,2.0,1.0,2.64,M3
+28189363342,Araujo-Roma,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,3.0,1.0,1.0,4.0,1.0,3.0,4.0,2.28,M2
+66715991354,"Salmerón, Prieto and Grau",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,5.0,1.0,4.0,2.0,1.0,1.0,2.547,M3
+35000090159,Colomer PLC,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,3.0,1.0,4.0,4.0,2.0,2.0,5.0,3.146,M3
+40895756339,Castilla Ltd,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,4.0,1.0,3.0,3.0,2.0,4.0,2.322,M2
+62246480868,"Cueto, Jerez and Cabo",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,4.0,3.0,4.0,3.0,4.0,4.0,2.0,3.861,M4
+23954835321,Pujadas-Belmonte,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,3.0,2.0,2.0,4.0,1.0,5.0,3.0,3.487,M3
+43715837417,Luz PLC,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,1.0,1.0,4.0,5.0,1.0,5.0,4.0,2.9,M3
+80409196578,"Galván, Gallo and Palomino",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,5.0,2.0,3.0,5.0,2.0,5.0,4.0,3.62,M4
+35406492810,Prieto-Heredia,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,4.0,2.0,1.0,3.0,3.0,2.0,2.457,M2
+36670134575,Sala Ltd,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,1.0,4.0,1.0,4.0,5.0,5.0,3.0,2.456,M2
+89159411130,Rivas Ltd,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,1.0,1.0,3.0,5.0,5.0,2.0,5.0,3.047,M3
+27526259469,"Portero, Mariscal and Abascal",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,3.0,1.0,3.0,2.0,2.0,2.0,1.0,2.53,M3
+14354523120,López-Pedrosa,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,1.0,4.0,3.0,2.0,3.0,5.0,3.0,2.9,M3
+26292351775,Bonilla-Cueto,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,3.0,4.0,1.0,4.0,2.0,4.0,2.745,M3
+9541453767,Adadia-Pagès,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,4.0,4.0,3.0,4.0,1.0,1.0,2.961,M3
+75868811273,Alcolea Inc,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,1.0,3.0,4.0,3.0,2.0,1.0,3.0,2.77,M3
+43670108999,Tomás Inc,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,2.0,3.0,2.0,3.0,2.0,3.0,5.0,2.937,M3
+83272000319,España PLC,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,4.0,2.0,4.0,2.0,5.0,2.0,2.0,2.128,M2
+30228258871,"España, Múgica and Goicoechea",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,2.0,2.0,4.0,4.0,5.0,3.0,2.0,2.81,M3
+70260068401,"Castellanos, Carlos and Baró",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,4.0,3.0,2.0,5.0,3.0,5.0,3.123,M3
+16709956037,"Aranda, Rosales and Canals",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,4.0,5.0,4.0,1.0,5.0,4.0,4.0,2.896,M3
+20944823289,Guerrero-Amorós,SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,4.0,5.0,2.0,2.0,5.0,2.0,4.0,3.707,M4
+23679833265,"Román, Azorin and Blasco",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,4.0,4.0,5.0,1.0,2.0,5.0,3.051,M3
+18197679937,"Cabrero, Velázquez and Ferrán",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,3.0,2.0,5.0,5.0,4.0,1.0,3.0,3.3,M3
+83037905356,Arroyo and Sons,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,3.0,4.0,5.0,5.0,4.0,4.0,5.0,2.0,4.576,M5
+20839308954,Paredes-Ramirez,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,2.0,2.0,2.0,5.0,2.0,5.0,3.0,2.981,M3
+37347739069,Mariño Inc,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,5.0,3.0,5.0,5.0,1.0,2.0,2.628,M3
+69177360462,"Español, Roda and Coca",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,4.0,3.0,1.0,1.0,4.0,3.0,2.502,M3
+86711568481,Tejero and Sons,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,4.0,2.0,3.0,5.0,2.0,2.0,2.448,M2
+57929107849,Valencia PLC,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,1.0,3.0,4.0,5.0,3.0,5.0,2.979,M3
+64344339856,"Aramburu, Peral and Cáceres",SEC3,Construcción,TE-1,Microempresa,2025-12-09,3.0,3.0,2.0,4.0,3.0,5.0,5.0,4.0,2.824,M3
+17231126458,"Adán, Nieto and Riba",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,4.0,3.0,1.0,1.0,3.0,1.0,1.0,1.776,M2
+70976277342,"Gascón, Pagès and Ojeda",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,2.0,3.0,1.0,2.0,3.0,1.0,4.0,4.0,2.585,M3
+49684008762,Narváez-Montero,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,2.0,5.0,2.0,3.0,4.0,5.0,3.0,3.531,M4
+78927716505,Narváez-Briones,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,3.0,5.0,5.0,4.0,2.0,1.0,2.0,3.76,M4
+91996381463,"Ayuso, Cano and Salinas",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,5.0,3.0,4.0,5.0,1.0,2.0,3.0,3.421,M3
+55558705547,Carmona-Llobet,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,3.0,2.0,5.0,3.0,4.0,5.0,5.0,3.58,M4
+91083057078,Bustos and Sons,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,2.0,2.0,5.0,1.0,2.0,4.0,1.0,2.42,M2
+17926557618,"Fuertes, Escribano and Jimenez",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,5.0,4.0,4.0,2.0,1.0,5.0,3.0,3.27,M3
+99954456823,Aznar-Roig,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,1.0,3.0,1.0,1.0,4.0,1.0,3.0,2.123,M2
+91505644682,Palmer Group,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,2.0,5.0,1.0,2.0,1.0,2.0,5.0,2.81,M3
+56959749029,Palomar-Estévez,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,3.0,4.0,1.0,3.0,4.0,5.0,5.0,5.0,3.39,M3
+1099697221,Guillén Ltd,SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,5.0,2.0,5.0,4.0,2.0,2.0,4.0,2.456,M2
+23716166713,Royo Group,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,4.0,1.0,1.0,1.0,1.0,3.0,1.0,1.312,M1
+2955585439,Gallego-Pazos,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,2.0,1.0,5.0,3.0,1.0,5.0,2.0,2.772,M3
+16882645392,Malo LLC,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,5.0,3.0,2.0,4.0,3.0,2.0,3.078,M3
+13961174627,"Pacheco, Tolosa and Cervantes",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,1.0,3.0,3.0,3.0,2.0,5.0,3.0,5.0,2.36,M2
+1920462769,Aznar-Arellano,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,2.0,3.0,5.0,2.0,4.0,4.0,3.213,M3
+6961356136,Laguna-Morante,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,3.0,3.0,5.0,5.0,1.0,4.0,3.0,4.048,M4
+71805008982,Madrid LLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,4.0,4.0,3.0,5.0,5.0,5.0,5.0,3.08,M3
+81427683264,Portero-Villalobos,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,2.0,5.0,5.0,2.0,2.0,4.0,4.0,2.816,M3
+37028768406,Castro LLC,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,3.0,5.0,2.0,3.0,2.0,1.0,3.0,3.09,M3
+18569180823,"Ibarra, Sanz and Campo",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,4.0,4.0,5.0,2.0,3.0,4.0,4.0,3.0,3.213,M3
+78045156423,Piñeiro Inc,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,5.0,3.0,5.0,2.0,1.0,1.0,3.0,2.408,M2
+96934932898,"Larrañaga, Abril and Piñeiro",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,2.0,2.0,1.0,2.0,3.0,5.0,2.403,M2
+30591257479,Vega-Mata,SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,5.0,5.0,1.0,4.0,2.0,3.0,1.0,2.576,M3
+43161310971,"Cañete, Elías and Perea",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,4.0,3.0,3.0,1.0,1.0,2.0,2.718,M3
+99606744629,"Cobo, Priego and Andreu",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,4.0,2.0,1.0,1.0,5.0,3.0,2.0,2.26,M2
+62395381276,Sáez-Puerta,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,4.0,2.0,4.0,4.0,4.0,4.0,5.0,2.988,M3
+42098444514,"Tolosa, Barrios and Morell",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,5.0,1.0,5.0,1.0,3.0,5.0,5.0,3.16,M3
+51546517641,"Mata, Sedano and Vara",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,4.0,2.0,1.0,4.0,1.0,3.0,4.0,2.838,M3
+88904840363,Almeida Group,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,1.0,5.0,3.0,4.0,5.0,5.0,3.384,M3
+88378852261,Viñas Inc,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,3.0,3.0,5.0,5.0,5.0,2.0,3.0,4.455,M4
+68516462529,"Frutos, Mesa and Zabaleta",SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,4.0,2.0,1.0,5.0,5.0,1.0,1.0,1.8,M2
+96714870071,Suarez-Segarra,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,1.0,3.0,5.0,3.0,1.0,1.0,4.0,2.74,M3
+82243006356,Téllez and Sons,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,4.0,2.0,3.0,5.0,3.0,5.0,1.0,2.592,M3
+45603080914,Canals-Rebollo,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,5.0,4.0,3.0,1.0,4.0,3.0,2.0,3.12,M3
+25099836218,Alcalde-Monreal,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,2.0,5.0,2.0,1.0,1.0,2.0,3.0,1.0,2.04,M2
+82731936491,"Roca, Tovar and Cañellas",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,4.0,4.0,1.0,5.0,4.0,4.0,4.0,3.982,M4
+56755830076,"Palacios, Mur and Garay",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,5.0,3.0,3.0,3.0,4.0,2.0,2.0,5.0,3.33,M3
+77424008757,Silva PLC,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,4.0,1.0,5.0,1.0,1.0,2.0,1.0,2.115,M2
+10306638345,"Río, Cifuentes and Marcos",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,3.0,2.0,1.0,2.0,5.0,5.0,2.0,2.52,M3
+92939842832,"Gimeno, Lledó and Alegria",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,2.0,4.0,4.0,4.0,1.0,1.0,1.0,5.0,2.7,M3
+90086484449,"Gomez, Bosch and Lopez",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,3.0,1.0,3.0,4.0,2.0,2.0,1.0,2.0,2.44,M2
+94332167357,Sanmiguel Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,4.0,1.0,1.0,2.0,5.0,4.0,5.0,3.21,M3
+59301139139,Aliaga-Aguilera,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,4.0,1.0,1.0,2.0,1.0,4.0,1.0,4.0,2.464,M2
+85709566821,Hurtado Inc,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,2.0,4.0,3.0,5.0,1.0,2.0,3.0,3.24,M3
+70872844500,"Jove, Rocamora and Leiva",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,4.0,2.0,1.0,3.0,5.0,4.0,3.0,2.49,M2
+33894993583,Vera Inc,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,4.0,4.0,3.0,1.0,1.0,3.0,4.0,2.71,M3
+27557621621,Mate-Malo,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,5.0,5.0,3.0,1.0,1.0,1.0,4.0,3.586,M4
+8940893688,Gascón-Pedrero,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,5.0,3.0,1.0,3.0,2.0,3.0,2.0,2.39,M2
+7295906215,"Alberdi, Escolano and Castell",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,2.0,1.0,4.0,5.0,2.0,5.0,1.0,2.152,M2
+66717372166,Navas-Anaya,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,5.0,3.0,2.0,2.0,3.0,1.0,2.835,M3
+16992380898,Bayo-Marquez,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,4.0,1.0,5.0,5.0,2.0,4.0,2.0,3.586,M4
+60119991283,Montes and Sons,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,2.0,3.0,3.0,4.0,4.0,1.0,5.0,3.212,M3
+15320469959,Trujillo Inc,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,3.0,3.0,2.0,3.0,5.0,1.0,4.0,2.97,M3
+76111856078,"Vendrell, Ayllón and Romeu",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,4.0,5.0,5.0,4.0,4.0,2.0,3.357,M3
+18241621799,"Ramírez, Losada and Oliveras",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,1.0,4.0,5.0,5.0,2.0,3.0,2.34,M2
+45365851174,Cepeda-Pellicer,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,3.0,3.0,5.0,4.0,2.0,4.0,1.0,1.0,3.267,M3
+53951734746,Ocaña and Sons,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,5.0,4.0,1.0,4.0,2.0,4.0,2.826,M3
+74443242187,"Pulido, Zamorano and Isern",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,4.0,2.0,5.0,5.0,3.0,4.0,4.0,3.555,M4
+36051419401,Berenguer LLC,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,3.0,3.0,2.0,1.0,1.0,4.0,5.0,2.6,M3
+98964388440,Rico Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,4.0,2.0,1.0,1.0,2.0,1.0,5.0,2.55,M3
+30739985206,Díaz-Rodrigo,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,5.0,3.0,3.0,4.0,4.0,2.0,3.051,M3
+983864798,"Roldan, Rivera and Marqués",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,3.0,2.0,2.0,3.0,1.0,2.0,2.205,M2
+74827623416,"Sabater, Baró and Izaguirre",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,4.0,2.0,1.0,3.0,3.0,2.0,3.0,2.45,M2
+12812821090,Ayala Inc,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,5.0,2.0,1.0,3.0,1.0,3.0,3.0,2.466,M2
+54624808943,Navarrete Inc,SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,3.0,5.0,1.0,3.0,5.0,1.0,3.0,2.144,M2
+95077074226,Llorente-Pulido,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,1.0,3.0,5.0,4.0,3.0,3.0,5.0,3.905,M4
+74834380083,Cervantes-Pedro,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,5.0,5.0,1.0,4.0,5.0,1.0,5.0,3.652,M4
+32148244112,Díaz-Pons,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,1.0,2.0,1.0,3.0,5.0,1.0,2.331,M2
+95224468414,Rojas LLC,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,1.0,1.0,4.0,5.0,4.0,1.0,5.0,2.072,M2
+54013755112,"González, Gascón and Almeida",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,5.0,5.0,3.0,3.0,4.0,2.0,1.0,3.05,M3
+33990057043,Rodrigo-Borrego,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,1.0,1.0,4.0,5.0,4.0,4.0,5.0,3.454,M3
+87131324769,Rebollo-Rubio,SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,3.0,4.0,4.0,5.0,5.0,4.0,2.0,4.257,M4
+60507453378,Cerdán-Riera,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,1.0,4.0,2.0,2.0,5.0,4.0,2.664,M3
+94355167057,Gonzalez Ltd,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,4.0,3.0,1.0,1.0,1.0,1.0,1.0,1.71,M2
+89677537163,Ferrández-Barceló,SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,5.0,1.0,1.0,1.0,3.0,4.0,2.0,1.688,M2
+20244279036,Quintana-Ayllón,SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,3.0,3.0,2.0,3.0,3.0,2.0,3.0,2.064,M2
+87477882878,"Porcel, Castelló and Roura",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,4.0,2.0,2.0,4.0,1.0,5.0,2.0,2.574,M3
+87601365617,Elías-Aguirre,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,3.0,2.0,5.0,4.0,5.0,5.0,3.0,3.296,M3
+25510307461,Rosa PLC,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,3.0,3.0,4.0,2.0,5.0,2.0,4.0,2.844,M3
+75405192747,Antúnez-Barrera,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,2.0,2.0,4.0,2.0,1.0,2.0,5.0,5.0,2.87,M3
+92838355793,Goñi-Buendía,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,3.0,4.0,4.0,3.0,4.0,1.0,2.0,3.09,M3
+63705555742,Pinilla-Rueda,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,2.0,3.0,4.0,1.0,5.0,4.0,4.0,3.105,M3
+34492047622,"Pascual, Quevedo and Casanovas",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,3.0,5.0,2.0,2.0,4.0,2.0,1.0,3.388,M3
+23565423189,Chaparro-Valenzuela,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,2.0,4.0,2.0,1.0,2.0,2.0,2.34,M2
+14701798768,"Lledó, Sanmartín and Huguet",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,1.0,5.0,1.0,2.0,1.0,3.0,1.926,M2
+81092325963,Navarro-Julián,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,4.0,5.0,5.0,3.0,2.0,2.0,3.0,1.0,3.465,M3
+18874697815,Casado-Machado,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,4.0,4.0,3.0,3.0,1.0,3.0,4.0,3.34,M3
+98501938201,Higueras-Arribas,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,2.0,2.0,3.0,2.0,2.0,2.0,2.0,2.43,M2
+89736042091,Reig Group,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,2.0,5.0,1.0,2.0,3.0,2.0,2.0,2.008,M2
+41441591709,"Marco, Riera and Guardia",SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,5.0,1.0,5.0,5.0,3.0,3.0,3.0,2.512,M3
+48724352019,"Ros, Paz and Ponce",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,3.0,1.0,1.0,5.0,5.0,1.0,4.0,3.63,M4
+54937242680,"Fuente, Barranco and Ribes",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,2.0,4.0,3.0,3.0,3.0,1.0,2.565,M3
+98619884430,Ojeda-Benitez,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,1.0,2.0,4.0,1.0,2.0,4.0,5.0,2.216,M2
+31743110678,Riba LLC,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,1.0,5.0,4.0,1.0,5.0,5.0,2.943,M3
+54908640886,Vergara LLC,SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,1.0,2.0,1.0,1.0,2.0,2.0,1.0,1.416,M1
+8538949406,Pizarro-Jordá,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,2.0,4.0,4.0,2.0,3.0,5.0,4.0,3.0,2.672,M3
+5603589580,"Gomis, Parejo and Salvà",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,1.0,4.0,3.0,2.0,3.0,2.0,2.709,M3
+29726176345,Jaén-Vila,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,4.0,2.0,2.0,4.0,3.0,2.0,2.0,3.0,2.24,M2
+36134744023,Guillén LLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,5.0,1.0,2.0,1.0,1.0,3.0,2.0,2.25,M2
+74333145115,Casanova-Aguirre,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,4.0,1.0,1.0,5.0,2.0,2.0,3.0,2.0,2.827,M3
+36408446493,Folch Ltd,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,4.0,5.0,5.0,4.0,2.0,1.0,2.0,3.82,M4
+78755461675,Duarte-Cortes,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,3.0,3.0,1.0,4.0,2.0,4.0,1.0,2.937,M3
+7341543911,"Sala, Borrás and Esteve",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,4.0,5.0,2.0,3.0,3.0,5.0,1.0,3.17,M3
+22912984518,Agudo-Mayo,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,1.0,5.0,3.0,5.0,3.0,5.0,4.0,3.024,M3
+33086498518,Aranda Ltd,SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,1.0,5.0,3.0,5.0,2.0,3.0,3.0,3.916,M4
+29150912602,Solé-Revilla,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,5.0,5.0,3.0,1.0,1.0,5.0,2.862,M3
+89494593768,"Barragán, Hoz and Alarcón",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,4.0,3.0,2.0,1.0,1.0,5.0,3.0,2.85,M3
+4245534116,Azorin-Blazquez,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,1.0,5.0,4.0,2.0,3.0,3.0,3.0,1.0,3.047,M3
+24580913816,Zamorano-Giménez,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,5.0,2.0,2.0,5.0,3.0,2.0,2.0,3.04,M3
+75254941911,Rius-Pereira,SEC4,Energía,TE-4,Gran empresa,2025-12-09,5.0,3.0,2.0,5.0,4.0,3.0,5.0,1.0,3.905,M4
+37486854635,Diaz-Álvaro,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,1.0,3.0,1.0,5.0,3.0,5.0,3.0,2.96,M3
+42876058878,"Alemany, León and Blazquez",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,3.0,4.0,1.0,2.0,1.0,5.0,1.0,3.0,2.19,M2
+66307013694,Fábregas-Diéguez,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,2.0,4.0,4.0,5.0,2.0,5.0,5.0,5.0,3.501,M4
+99072190834,Badía and Sons,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,5.0,2.0,2.0,2.0,5.0,5.0,5.0,3.006,M3
+64292812999,Gómez Ltd,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,1.0,5.0,3.0,3.0,5.0,2.0,4.0,3.04,M3
+79920008618,Mendoza-Julián,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,3.0,1.0,2.0,4.0,5.0,4.0,4.0,1.0,2.456,M2
+97294796814,Jerez Ltd,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,3.0,3.0,3.0,5.0,2.0,4.0,4.0,3.575,M4
+5567762257,"Amigó, Moya and Alcalá",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,5.0,2.0,5.0,5.0,4.0,5.0,1.0,5.0,3.98,M4
+32243323587,Figuerola Ltd,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,1.0,1.0,1.0,1.0,2.0,3.0,2.0,1.705,M2
+92854020558,Vidal-Vallés,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,1.0,2.0,1.0,1.0,1.0,3.0,2.0,1.746,M2
+72125520872,Torrens Group,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,2.0,1.0,4.0,4.0,3.0,5.0,5.0,3.377,M3
+35235719447,"Guillén, Bernat and Querol",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,3.0,1.0,5.0,4.0,4.0,3.0,2.0,1.0,3.22,M3
+74278100859,Arco and Sons,SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,4.0,4.0,3.0,1.0,4.0,3.0,5.0,3.443,M3
+96817503869,"Berrocal, Cerdá and Castelló",SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,4.0,5.0,4.0,4.0,4.0,3.0,1.0,2.896,M3
+77864497935,"Ropero, Ordóñez and Barragán",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,3.0,5.0,1.0,5.0,4.0,3.0,1.0,3.37,M3
+88411287743,"Viña, Miró and Armengol",SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,1.0,4.0,1.0,1.0,3.0,5.0,4.0,2.64,M3
+88753425134,Tomas Inc,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,2.0,4.0,4.0,5.0,1.0,2.0,3.0,3.04,M3
+12973649812,Vega-Herranz,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,4.0,5.0,3.0,5.0,3.0,3.0,5.0,2.944,M3
+34585694240,Orozco and Sons,SEC4,Energía,TE-1,Microempresa,2025-12-09,3.0,5.0,4.0,3.0,1.0,5.0,4.0,5.0,2.8,M3
+51123359019,"Franco, Cerdá and Cabo",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,1.0,4.0,4.0,3.0,3.0,3.0,2.709,M3
+34921188706,Castells-Llorente,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,4.0,2.0,3.0,2.0,5.0,4.0,1.0,2.72,M3
+30133841530,Almeida LLC,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,4.0,4.0,1.0,1.0,4.0,2.0,3.0,2.42,M2
+9233971592,Blanes Inc,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,1.0,5.0,1.0,4.0,2.0,1.0,5.0,2.072,M2
+61793209739,Cortés and Sons,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,2.0,2.0,4.0,2.0,5.0,2.0,5.0,1.0,2.691,M3
+21850693677,Cabeza Inc,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,1.0,1.0,5.0,3.0,5.0,3.0,4.0,3.564,M4
+47474783890,Marín-Baeza,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,4.0,1.0,4.0,1.0,3.0,3.0,2.259,M2
+6442664047,Bellido LLC,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,4.0,1.0,4.0,4.0,1.0,5.0,2.0,2.704,M3
+56390263910,Sanmiguel-Iborra,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,1.0,3.0,3.0,2.0,4.0,2.0,3.0,2.84,M3
+5377117038,Tovar Inc,SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,3.0,5.0,4.0,4.0,2.0,5.0,4.0,2.968,M3
+32886998021,"Sanabria, Baeza and Puga",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,3.0,1.0,4.0,2.0,3.0,4.0,3.0,3.168,M3
+21385965154,Alonso-Hierro,SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,5.0,1.0,5.0,3.0,2.0,4.0,5.0,2.568,M3
+16515607463,"Cid, Salinas and Blázquez",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,1.0,2.0,3.0,3.0,3.0,1.0,4.0,3.0,2.64,M3
+55661274408,Gallego-Serna,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,4.0,5.0,2.0,3.0,4.0,3.0,2.889,M3
+29734897006,Aguilera-Páez,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,4.0,4.0,5.0,2.0,1.0,4.0,4.0,3.47,M3
+77624036030,"Catalán, Bermúdez and Sans",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,4.0,1.0,5.0,1.0,1.0,3.0,2.0,2.64,M3
+78618212273,Quintero Ltd,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,3.0,4.0,3.0,5.0,3.0,4.0,1.0,3.25,M3
+5148023425,Machado-Figueras,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,4.0,2.0,2.0,5.0,3.0,4.0,1.0,2.66,M3
+27677456088,Asensio Ltd,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,4.0,2.0,1.0,5.0,5.0,1.0,2.574,M3
+67936576996,Blanca-Castrillo,SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,4.0,4.0,3.0,5.0,5.0,4.0,3.0,3.861,M4
+86522741954,Frutos-Uría,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,1.0,3.0,4.0,5.0,2.0,3.0,2.682,M3
+9483032210,Doménech PLC,SEC3,Construcción,TE-1,Microempresa,2025-12-09,1.0,1.0,3.0,5.0,2.0,3.0,5.0,1.0,2.272,M2
+77078748777,"Pelayo, Hernández and Mateos",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,3.0,1.0,4.0,1.0,1.0,4.0,5.0,2.56,M3
+89108390988,"Lucas, Montes and Alvarado",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,3.0,1.0,1.0,4.0,1.0,1.0,5.0,2.101,M2
+67794444407,Cornejo-Gargallo,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,4.0,3.0,1.0,4.0,1.0,1.0,4.0,2.43,M2
+17951784953,"Ballester, Torres and Alarcón",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,3.0,4.0,5.0,3.0,1.0,5.0,5.0,3.9,M4
+47506039781,"Baró, Grau and Batalla",SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,2.0,2.0,4.0,4.0,5.0,3.0,5.0,3.883,M4
+60478211609,"Artigas, Baquero and Anglada",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,3.0,3.0,1.0,1.0,3.0,1.0,4.0,1.824,M2
+30598670972,"Lago, Jiménez and Valenciano",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,3.0,5.0,3.0,3.0,5.0,3.0,3.546,M4
+30585271972,Monreal Inc,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,3.0,4.0,1.0,5.0,3.0,3.0,4.0,2.88,M3
+55373414242,Murcia-Artigas,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,4.0,1.0,2.0,3.0,3.0,1.0,4.0,2.39,M2
+72406209741,Campo PLC,SEC4,Energía,TE-4,Gran empresa,2025-12-09,3.0,5.0,2.0,4.0,1.0,2.0,3.0,3.0,3.113,M3
+77762358695,Garriga-Benavides,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,4.0,5.0,5.0,5.0,1.0,1.0,4.0,3.654,M4
+40688974023,Isern Inc,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,3.0,4.0,2.0,4.0,1.0,5.0,3.0,3.564,M4
+71097674768,"Esparza, Pallarès and Marcos",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,1.0,3.0,1.0,4.0,1.0,3.0,5.0,5.0,2.67,M3
+53990880496,Alcaraz-Cerro,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,3.0,3.0,4.0,4.0,5.0,3.0,2.0,5.0,3.056,M3
+69882159204,Ribas Group,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,5.0,2.0,1.0,2.0,4.0,1.0,2.0,3.0,2.44,M2
+91613406961,Aramburu-Hernandez,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,2.0,1.0,2.0,5.0,1.0,4.0,3.0,2.75,M3
+94642351921,Alvarado Inc,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,5.0,1.0,5.0,5.0,5.0,1.0,5.0,3.828,M4
+22802823823,"Pozo, Montes and Rincón",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,5.0,5.0,2.0,3.0,1.0,5.0,2.916,M3
+56297358791,Chaparro-Benítez,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,1.0,1.0,3.0,1.0,4.0,2.0,4.0,2.49,M2
+28495981146,"Valencia, Luján and Paniagua",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,3.0,3.0,1.0,5.0,2.0,5.0,2.691,M3
+23853366332,Cardona-Elías,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,2.0,5.0,1.0,1.0,1.0,1.0,1.962,M2
+85875600820,Pereira-Valencia,SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,4.0,1.0,2.0,3.0,3.0,5.0,3.0,3.168,M3
+86496095676,Pavón and Sons,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,4.0,2.0,3.0,5.0,4.0,2.0,3.0,4.0,3.806,M4
+99144071614,Bosch-Pombo,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,2.0,4.0,3.0,1.0,4.0,1.0,5.0,2.82,M3
+24449509733,Castilla-Córdoba,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,4.0,3.0,2.0,5.0,1.0,4.0,2.0,2.98,M3
+6083507130,Montenegro Group,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,2.0,5.0,2.0,5.0,1.0,2.0,2.0,1.0,2.6,M3
+37558950902,"Esteve, Sevilla and Ayala",SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,5.0,3.0,2.0,4.0,1.0,4.0,2.0,3.047,M3
+2855175474,Chaves-Millán,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,4.0,3.0,1.0,5.0,5.0,2.0,4.0,3.02,M3
+3639839080,Sacristán Group,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,1.0,2.0,1.0,3.0,1.0,1.0,3.0,1.584,M2
+2962602329,Gomis Inc,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,3.0,2.0,4.0,2.0,5.0,3.0,5.0,3.28,M3
+68109580939,Barrios Group,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,2.0,1.0,1.0,4.0,3.0,3.0,2.0,2.431,M2
+23586497154,Chaves-Salvà,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,5.0,4.0,5.0,2.0,4.0,3.0,2.0,5.0,2.968,M3
+72160440616,Borrell Inc,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,4.0,4.0,5.0,2.0,4.0,1.0,2.0,1.0,3.454,M3
+68152581880,Cabanillas Ltd,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,4.0,1.0,5.0,5.0,4.0,2.0,4.0,2.576,M3
+73416635733,Pujol LLC,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,1.0,4.0,3.0,3.0,2.0,3.0,2.25,M2
+98684540882,Casado Group,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,1.0,2.0,4.0,3.0,5.0,2.0,1.0,2.84,M3
+57516852782,Barrio Group,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,3.0,1.0,5.0,5.0,5.0,2.0,4.0,3.16,M3
+4155435033,"Navarrete, Rodríguez and Lasa",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,4.0,3.0,1.0,2.0,5.0,4.0,3.0,5.0,3.311,M3
+4663981493,Diaz and Sons,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,2.0,4.0,5.0,2.0,5.0,4.0,4.0,3.69,M4
+33777481610,Ricart and Sons,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,4.0,2.0,4.0,3.0,3.0,5.0,3.0,3.55,M4
+23912557321,Iñiguez-Mascaró,SEC4,Energía,TE-4,Gran empresa,2025-12-09,3.0,5.0,3.0,2.0,4.0,1.0,4.0,5.0,3.729,M4
+7042471486,Castilla Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,3.0,2.0,5.0,2.0,2.0,2.0,2.0,2.82,M3
+28296568885,"Manzano, Sebastián and Alfonso",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,3.0,5.0,1.0,4.0,5.0,3.0,2.745,M3
+58931842630,"Monreal, Núñez and Andres",SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,2.0,5.0,5.0,5.0,3.0,1.0,2.0,3.276,M3
+65623267210,Becerra Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,1.0,5.0,2.0,3.0,5.0,1.0,1.0,2.86,M3
+58317361661,Santana Group,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,5.0,1.0,2.0,1.0,2.0,3.0,5.0,3.0,2.61,M3
+20588047881,Ramis Ltd,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,4.0,4.0,3.0,4.0,3.0,4.0,3.0,2.0,2.664,M3
+52895405608,"Rozas, Ferreras and Cáceres",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,4.0,3.0,3.0,2.0,1.0,5.0,2.493,M1
+4667135781,Palacios Ltd,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,5.0,2.0,2.0,4.0,5.0,1.0,3.0,2.4,M2
+72172664764,"Arce, Salgado and Tena",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,5.0,2.0,3.0,5.0,2.0,3.0,2.655,M3
+95497860533,Menéndez LLC,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,2.0,2.0,2.0,2.0,3.0,3.0,2.394,M2
+63888188601,"Otero, Borrás and Luján",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,2.0,1.0,1.0,1.0,5.0,3.0,3.0,1.896,M2
+88274354099,Pozo-Saez,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,4.0,4.0,3.0,4.0,2.0,5.0,3.0,2.979,M3
+95155927043,Córdoba LLC,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,4.0,2.0,4.0,5.0,3.0,4.0,2.0,3.586,M4
+4813911219,Suarez-Juan,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,4.0,4.0,5.0,1.0,5.0,4.0,5.0,2.864,M3
+82147615874,Pol-Ramón,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,4.0,3.0,1.0,1.0,2.0,2.0,2.232,M2
+18045733735,Pulido Group,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,1.0,1.0,5.0,1.0,3.0,2.0,2.52,M3
+14899877984,Salamanca-Montoya,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,4.0,1.0,1.0,4.0,1.0,3.0,5.0,2.061,M2
+89373037484,"Cañellas, Santamaría and Tudela",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,4.0,1.0,4.0,1.0,3.0,4.0,5.0,3.641,M4
+88396881552,Amat-Prada,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,5.0,3.0,3.0,4.0,3.0,5.0,5.0,2.888,M3
+98307608723,"Montero, Jaume and Tapia",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,1.0,4.0,5.0,5.0,5.0,4.0,3.294,M3
+37821703677,"Albero, Córdoba and Criado",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,2.0,2.0,2.0,4.0,1.0,1.0,5.0,5.0,2.73,M3
+93891146955,Pareja-Ortiz,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,4.0,1.0,2.0,4.0,2.0,5.0,2.205,M2
+76018031117,Arregui-Samper,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,2.0,5.0,3.0,3.0,3.0,1.0,3.0,4.0,2.91,M3
+39864671246,Cisneros-Bastida,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,1.0,1.0,2.0,1.0,4.0,1.0,3.0,4.0,2.387,M2
+83938501988,"Orozco, Carnero and Sosa",SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,3.0,1.0,3.0,5.0,2.0,2.0,2.0,3.08,M3
+22321747538,Pintor Group,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,5.0,2.0,1.0,1.0,2.0,3.0,4.0,2.409,M2
+89628352790,Colom Group,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,4.0,1.0,2.0,4.0,3.0,4.0,2.565,M3
+73423250852,Benavides-Arco,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,4.0,1.0,2.0,3.0,5.0,5.0,5.0,3.399,M3
+72251667760,Bernad Ltd,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,4.0,5.0,1.0,4.0,3.0,2.0,5.0,4.0,2.943,M3
+47905389048,Bolaños LLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,3.0,2.0,5.0,5.0,1.0,1.0,4.0,2.536,M3
+75390879185,Rius Group,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,2.0,4.0,1.0,2.0,3.0,5.0,3.0,4.0,2.794,M3
+50787187743,Cervantes and Sons,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,4.0,1.0,4.0,2.0,2.0,4.0,2.475,M2
+33085058330,Rosado-Carreño,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,3.0,5.0,4.0,5.0,2.0,2.0,4.0,3.718,M4
+69679812238,Coca Inc,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,3.0,4.0,1.0,4.0,2.0,1.0,2.0,2.256,M2
+26232274976,Valls-Pozo,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,3.0,3.0,4.0,4.0,1.0,1.0,3.0,2.0,2.04,M2
+58615248710,"Tejero, Estévez and Arcos",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,3.0,5.0,4.0,3.0,2.0,1.0,4.0,3.39,M3
+4220016526,"Salinas, González and Ríos",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,5.0,5.0,1.0,5.0,2.0,4.0,2.0,3.069,M3
+11504315830,"Luque, Cortina and Márquez",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,1.0,4.0,5.0,5.0,4.0,1.0,2.376,M2
+68935489818,Ríos LLC,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,3.0,4.0,2.0,4.0,1.0,2.0,1.0,2.592,M3
+39989280301,Marquez PLC,SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,1.0,3.0,4.0,2.0,4.0,4.0,4.0,2.624,M3
+86436817946,"Céspedes, Rosa and Giménez",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,2.0,3.0,5.0,1.0,5.0,5.0,2.0,2.0,2.826,M3
+15306116754,Palacio-Quintana,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,1.0,3.0,2.0,4.0,4.0,4.0,1.0,3.146,M3
+80651025456,Torralba-Carrión,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,3.0,1.0,4.0,1.0,2.0,1.0,2.0,1.608,M2
+52706501638,"Alfonso, Campillo and Aznar",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,5.0,1.0,1.0,4.0,5.0,1.0,4.0,3.0,2.424,M2
+8118185508,Ledesma Group,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,3.0,1.0,4.0,3.0,3.0,1.0,2.475,M2
+31036205402,Oliva Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,3.0,1.0,5.0,3.0,4.0,3.0,1.0,2.74,M3
+45907506765,Guitart and Sons,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,4.0,1.0,5.0,5.0,5.0,2.0,3.042,M3
+42493313112,Vera LLC,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,1.0,3.0,5.0,3.0,3.0,5.0,1.0,3.0,2.772,M3
+85690227761,Luján-Rosa,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,4.0,2.0,1.0,2.0,4.0,3.0,4.0,2.71,M3
+7562847993,Verdú-Martinez,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,3.0,5.0,4.0,2.0,4.0,1.0,2.736,M3
+41504166416,Pedraza PLC,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,5.0,3.0,5.0,5.0,3.0,3.0,3.42,M3
+43892908702,Sobrino-Canet,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,1.0,5.0,3.0,4.0,5.0,3.0,3.141,M3
+18842613328,"Juárez, Verdejo and Carmona",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,4.0,3.0,4.0,4.0,5.0,1.0,5.0,3.24,M3
+69310635777,"Ferrera, Andreu and Rico",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,1.0,3.0,1.0,1.0,2.0,4.0,1.998,M2
+27003955205,"Santamaría, Expósito and Gomez",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,2.0,5.0,2.0,3.0,1.0,3.0,3.0,3.25,M3
+55947337962,"Madrid, Barba and Bernad",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,4.0,1.0,3.0,1.0,4.0,2.0,4.0,2.519,M3
+41226509618,Galan-Sans,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,4.0,1.0,2.0,3.0,4.0,3.0,1.0,2.49,M2
+56319347477,"Pacheco, Godoy and Alvarado",SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,3.0,5.0,1.0,1.0,1.0,1.0,5.0,3.047,M3
+27023224976,Cámara LLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,5.0,4.0,3.0,5.0,2.0,1.0,5.0,2.0,3.39,M3
+97313083150,Losada Ltd,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,3.0,2.0,2.0,5.0,1.0,2.0,2.0,1.856,M2
+1286434280,Olivera PLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,3.0,5.0,3.0,5.0,1.0,4.0,1.0,3.0,3.12,M3
+52404430916,Blanca-Cortes,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,1.0,1.0,1.0,2.0,1.0,2.0,1.0,1.0,1.397,M1
+2770998064,Amigó-Nevado,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,2.0,4.0,1.0,1.0,2.0,4.0,4.0,1.712,M2
+19827592535,Aramburu-Izaguirre,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,4.0,2.0,5.0,5.0,4.0,1.0,3.0,2.784,M3
+79976602145,Pallarès-Rius,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,2.0,4.0,3.0,1.0,1.0,2.0,2.0,2.541,M3
+19101762943,"Calderon, Mateos and Oliveras",SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,5.0,3.0,4.0,2.0,3.0,4.0,4.0,2.496,M1
+4883888041,Torrecilla and Sons,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,5.0,5.0,5.0,5.0,4.0,2.0,2.0,1.0,3.79,M4
+40821502135,Boix-Fabregat,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,4.0,3.0,3.0,1.0,2.0,4.0,4.0,3.146,M3
+66619484361,Pagès-Valentín,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,4.0,4.0,2.0,5.0,1.0,5.0,4.0,2.0,3.641,M4
+14581350163,Comas Ltd,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,4.0,2.0,4.0,5.0,1.0,2.0,2.673,M3
+62030877406,Roca-Barrios,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,4.0,4.0,4.0,4.0,5.0,5.0,4.0,5.0,3.87,M4
+83410182846,Marquez LLC,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,2.0,3.0,1.0,3.0,3.0,1.0,5.0,2.32,M2
+20121915003,"Barrios, Vicente and Torres",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,5.0,3.0,3.0,5.0,1.0,2.0,2.0,5.0,3.608,M4
+91110100898,Lloret and Sons,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,4.0,3.0,1.0,1.0,3.0,2.0,2.196,M2
+19738955334,"Ariza, Alfaro and Bermejo",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,2.0,2.0,3.0,5.0,2.0,1.0,5.0,2.9,M3
+2450446277,"Blasco, Escudero and Sanmiguel",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,2.0,3.0,2.0,4.0,3.0,2.0,3.0,2.48,M2
+14818062370,Ribera PLC,SEC4,Energía,TE-4,Gran empresa,2025-12-09,3.0,1.0,2.0,2.0,2.0,5.0,3.0,4.0,2.783,M3
+61470956184,Fuente-Galván,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,1.0,4.0,5.0,5.0,1.0,4.0,2.547,M3
+74052406928,"Iriarte, Saavedra and Franco",SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,3.0,4.0,4.0,3.0,5.0,1.0,2.0,2.408,M2
+48381181666,Peñas Inc,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,4.0,1.0,3.0,3.0,3.0,4.0,5.0,2.94,M3
+92450949764,"Alcaraz, Campoy and Gracia",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,1.0,1.0,5.0,3.0,3.0,3.0,2.538,M3
+51580321006,Porta-Beltran,SEC4,Energía,TE-4,Gran empresa,2025-12-09,3.0,3.0,4.0,1.0,5.0,5.0,4.0,3.0,3.652,M4
+67181553486,"Villalonga, Gámez and Naranjo",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,5.0,4.0,4.0,5.0,5.0,1.0,2.0,3.53,M4
+15604563660,Parejo Inc,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,5.0,2.0,5.0,3.0,1.0,2.0,4.0,2.68,M3
+23810065687,Arjona LLC,SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,4.0,3.0,1.0,3.0,3.0,4.0,2.394,M2
+94543811045,Medina-Borja,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,3.0,2.0,3.0,4.0,1.0,1.0,1.0,2.17,M2
+8191097476,Rojas-Villa,SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,2.0,5.0,5.0,3.0,2.0,4.0,2.0,3.773,M4
+59518535692,"Girona, Roig and Seco",SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,2.0,3.0,5.0,3.0,3.0,5.0,3.0,3.5,M4
+26800998238,"Poza, Nebot and Anglada",SEC2,Extractivas,TE-2,Pequeña empresa,2025-12-09,1.0,4.0,3.0,3.0,4.0,4.0,3.0,3.0,2.772,M3
+27296519031,Moraleda-Carbajo,SEC4,Energía,TE-1,Microempresa,2025-12-09,2.0,2.0,2.0,1.0,3.0,5.0,3.0,5.0,2.064,M2
+75715146418,Becerra-Osorio,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,5.0,2.0,3.0,1.0,2.0,1.0,4.0,2.44,M2
+76843044864,Piñol PLC,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,2.0,1.0,2.0,3.0,1.0,3.0,5.0,1.0,2.3,M2
+12884976098,"Vila, Jódar and Cortés",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,3.0,1.0,2.0,3.0,5.0,1.0,3.0,1.0,2.794,M3
+37417324835,"Nebot, Cervera and Perea",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,3.0,5.0,4.0,2.0,2.0,4.0,3.0,3.894,M4
+84716841915,"Tejera, Saez and Diez",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,1.0,2.0,1.0,4.0,4.0,5.0,1.0,2.882,M3
+96993981489,Canet-Palma,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,4.0,2.0,2.0,4.0,5.0,5.0,3.213,M3
+12673661479,Olivé-Alarcón,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,1.0,4.0,1.0,5.0,5.0,4.0,2.682,M3
+65085424815,Ribes Group,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,3.0,5.0,2.0,1.0,5.0,4.0,5.0,3.564,M4
+95608673471,Varela-Doménech,SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,1.0,3.0,1.0,5.0,2.0,4.0,3.0,2.152,M2
+32296010977,Serrano-Ibarra,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,3.0,4.0,5.0,3.0,3.0,4.0,3.168,M3
+85505561291,"Baró, Cantón and Amo",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,3.0,3.0,4.0,2.0,4.0,4.0,5.0,2.0,3.069,M3
+59121250937,"Arana, Alonso and Arteaga",SEC4,Energía,TE-1,Microempresa,2025-12-09,1.0,3.0,1.0,4.0,2.0,2.0,1.0,2.0,1.632,M2
+73868588899,"Escribano, Taboada and Uriarte",SEC3,Construcción,TE-1,Microempresa,2025-12-09,3.0,3.0,2.0,1.0,1.0,4.0,5.0,2.0,2.048,M2
+28049690648,"Carreras, Núñez and Andreu",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,2.0,4.0,2.0,2.0,5.0,1.0,4.0,2.99,M3
+29737481081,Pinedo PLC,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,4.0,5.0,2.0,2.0,2.0,4.0,1.0,2.55,M3
+91048093144,Belda PLC,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,4.0,2.0,5.0,5.0,1.0,1.0,2.0,3.454,M3
+43995129760,Ripoll-Torralba,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,4.0,4.0,1.0,1.0,4.0,2.0,3.0,3.0,2.86,M3
+84338774630,"Amigó, Aliaga and Arjona",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,2.0,4.0,3.0,4.0,4.0,3.0,4.0,3.67,M4
+14991509723,"Mesa, Quirós and Andrade",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,1.0,4.0,1.0,2.0,5.0,3.0,4.0,3.366,M3
+13152841898,"Mateu, Iglesia and Lopez",SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,5.0,5.0,2.0,1.0,5.0,2.0,2.0,2.656,M3
+86907851101,Cañete Inc,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,2.0,2.0,1.0,3.0,4.0,2.0,5.0,3.0,3.036,M3
+71294927377,Barrios-Sans,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,4.0,1.0,2.0,3.0,2.0,5.0,1.0,2.73,M3
+78377053016,"Verdejo, Álamo and Arnal",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,3.0,1.0,4.0,4.0,4.0,3.0,4.0,4.0,3.5,M4
+70262964294,"Garrido, Galindo and Valencia",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,4.0,3.0,4.0,4.0,4.0,3.0,3.177,M3
+93011314068,Bauzà LLC,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,1.0,3.0,3.0,4.0,2.0,5.0,1.0,4.0,2.24,M2
+32417885915,"Barceló, Rivas and Frutos",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,1.0,4.0,5.0,3.0,4.0,1.0,3.0,3.3,M3
+17338785993,Cobo Inc,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,3.0,1.0,2.0,2.0,5.0,1.0,1.0,2.56,M3
+10751360574,Durán-Bonet,SEC5,Servicios/Otros,TE-1,Microempresa,2025-12-09,1.0,4.0,1.0,4.0,4.0,3.0,4.0,4.0,2.488,M2
+26849682948,Romeu-Zamorano,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,5.0,3.0,4.0,2.0,2.0,4.0,5.0,3.5,M4
+60219470349,Otero-Nebot,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,4.0,1.0,2.0,2.0,3.0,2.0,2.421,M2
+73808903228,Prat Group,SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,1.0,3.0,3.0,1.0,2.0,5.0,1.0,2.53,M3
+35996086839,Soriano Inc,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,1.0,2.0,1.0,2.0,2.0,1.0,5.0,4.0,2.31,M2
+61809100845,Benítez Inc,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,4.0,1.0,5.0,4.0,5.0,5.0,5.0,4.0,4.21,M4
+85733679131,Sanabria Ltd,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,2.0,5.0,5.0,2.0,3.0,3.0,5.0,5.0,3.7,M4
+16276595127,Fonseca Group,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,2.0,3.0,1.0,4.0,4.0,4.0,4.0,1.0,2.256,M2
+66791990873,Pablo-Tejero,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,1.0,4.0,2.0,5.0,1.0,5.0,3.0,3.0,2.529,M3
+94433455730,Bernal-Vilanova,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,4.0,3.0,1.0,4.0,3.0,2.0,5.0,3.03,M3
+11359287897,Carlos Ltd,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,2.0,2.0,4.0,1.0,1.0,2.0,1.917,M2
+90068379742,Pineda-Girona,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,3.0,4.0,1.0,5.0,4.0,5.0,2.0,2.784,M3
+90957524491,Amorós PLC,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,5.0,4.0,5.0,3.0,1.0,1.0,3.0,5.0,3.52,M4
+41631702461,Bermejo PLC,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,1.0,1.0,2.0,1.0,5.0,2.0,3.0,4.0,2.106,M2
+46425459945,"Cisneros, Álvarez and Valle",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,3.0,4.0,1.0,5.0,3.0,4.0,1.0,1.0,3.245,M3
+38083077746,"Hernando, Cuevas and Taboada",SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,2.0,2.0,2.0,1.0,4.0,1.0,3.0,2.167,M2
+3237794484,Moll-Pinilla,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,5.0,1.0,5.0,4.0,2.0,4.0,2.0,2.0,2.97,M3
+67660139253,Bru Ltd,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,1.0,2.0,5.0,2.0,1.0,2.0,5.0,2.456,M2
+94148441285,Zamora-Heredia,SEC4,Energía,TE-1,Microempresa,2025-12-09,3.0,1.0,1.0,1.0,5.0,2.0,5.0,3.0,2.04,M2
+24305646995,"Casanovas, Aramburu and Pi",SEC4,Energía,TE-1,Microempresa,2025-12-09,5.0,5.0,4.0,1.0,4.0,2.0,4.0,5.0,2.96,M3
+91937503495,"Aparicio, Zabaleta and Badía",SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,3.0,5.0,2.0,5.0,1.0,5.0,5.0,4.444,M4
+42809304764,"Ponce, Morata and Arana",SEC4,Energía,TE-4,Gran empresa,2025-12-09,2.0,2.0,4.0,4.0,2.0,3.0,2.0,5.0,3.443,M3
+13043289874,Ruiz-Blanes,SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,3.0,5.0,2.0,4.0,3.0,4.0,4.0,2.944,M3
+85809125806,León and Sons,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,3.0,1.0,4.0,3.0,5.0,4.0,2.0,2.0,2.745,M3
+24399688596,"Cáceres, Bru and Pereira",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,5.0,2.0,4.0,2.0,4.0,3.0,4.0,1.0,2.608,M3
+99983863579,Bermudez-Esparza,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,2.0,2.0,2.0,3.0,1.0,2.0,3.0,5.0,2.48,M2
+9518579806,Valcárcel-Aguilar,SEC3,Construcción,TE-1,Microempresa,2025-12-09,2.0,4.0,4.0,4.0,2.0,2.0,3.0,1.0,2.328,M2
+51909163286,Ureña-Bru,SEC4,Energía,TE-1,Microempresa,2025-12-09,4.0,2.0,4.0,1.0,5.0,4.0,3.0,4.0,2.664,M3
+69313431639,"Cerezo, Marí and Sáenz",SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,2.0,3.0,5.0,3.0,5.0,4.0,4.0,4.092,M4
+84885558410,Vicens Inc,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,5.0,5.0,2.0,2.0,1.0,2.0,1.0,3.212,M3
+23843138197,Álvaro Ltd,SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,2.0,2.0,4.0,1.0,2.0,5.0,4.0,2.709,M3
+19510627281,Puerta-Palau,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,2.0,4.0,4.0,5.0,5.0,3.0,4.0,5.0,4.455,M4
+61713280563,Navas Group,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,4.0,4.0,4.0,2.0,3.0,2.0,5.0,3.0,2.68,M3
+88388601672,Ríos PLC,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,1.0,1.0,2.0,3.0,2.0,4.0,1.0,1.92,M2
+68762223118,"Palmer, Ortega and Sarabia",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,3.0,4.0,2.0,3.0,3.0,2.0,3.0,2.72,M3
+81200209762,Galvez-Conde,SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,5.0,4.0,1.0,5.0,1.0,4.0,1.0,4.0,2.646,M3
+71706845652,Yuste LLC,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,5.0,2.0,5.0,4.0,5.0,5.0,5.0,2.0,3.408,M3
+7451698407,"Casares, Rubio and Frutos",SEC1,Manufactura,TE-1,Microempresa,2025-12-09,4.0,3.0,3.0,1.0,4.0,1.0,4.0,2.0,2.232,M2
+38024951365,Manzano PLC,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,3.0,2.0,3.0,3.0,3.0,3.0,2.0,2.7,M3
+31830939541,"Sacristán, Carbó and Ropero",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,5.0,2.0,3.0,5.0,2.0,5.0,2.0,4.0,3.5,M4
+23329293620,Riba-Farré,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,3.0,1.0,3.0,1.0,4.0,3.0,1.0,3.0,2.39,M2
+62996826090,Ugarte-Cabañas,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,2.0,1.0,2.0,3.0,2.0,3.0,2.0,5.0,1.976,M2
+11563980797,"Guillen, Tovar and Esteve",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,3.0,1.0,1.0,4.0,3.0,2.0,1.872,M2
+45347045195,"Ropero, Vázquez and Pino",SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,2.0,5.0,3.0,5.0,5.0,3.0,2.0,3.619,M4
+56690449746,"Casares, Quevedo and Pagès",SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,1.0,3.0,4.0,1.0,2.0,4.0,1.0,2.0,2.2,M2
+5788542746,Escalona-Pera,SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,5.0,3.0,4.0,4.0,3.0,1.0,2.0,3.223,M3
+62250809594,"Villalba, Bartolomé and Ramírez",SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,4.0,5.0,2.0,5.0,4.0,4.0,2.0,4.389,M4
+73001759148,Arias-Paz,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,1.0,4.0,4.0,3.0,3.0,2.0,2.0,4.0,2.98,M3
+20912711048,Calleja Ltd,SEC4,Energía,TE-4,Gran empresa,2025-12-09,5.0,4.0,4.0,2.0,1.0,3.0,2.0,5.0,3.509,M4
+31891497187,"Pino, Gallardo and Llorente",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,4.0,3.0,2.0,1.0,4.0,2.0,2.0,2.0,2.223,M2
+1077342413,Alcántara Ltd,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,2.0,2.0,3.0,5.0,2.0,1.0,4.0,3.421,M3
+11017236330,Blanco-Fortuny,SEC3,Construcción,TE-1,Microempresa,2025-12-09,4.0,2.0,3.0,4.0,3.0,4.0,5.0,1.0,2.68,M3
+96750658041,"Nieto, Cuesta and Rojas",SEC4,Energía,TE-4,Gran empresa,2025-12-09,4.0,5.0,2.0,4.0,4.0,3.0,3.0,4.0,3.938,M4
+23502622381,"Cabrera, Girón and Barral",SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,5.0,4.0,4.0,4.0,4.0,2.0,2.0,3.7,M4
+37852186886,Prieto and Sons,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,1.0,5.0,4.0,4.0,5.0,5.0,3.0,2.0,4.081,M4
+75550630925,"Ramirez, Benet and Mayo",SEC4,Energía,TE-1,Microempresa,2025-12-09,5.0,1.0,1.0,3.0,4.0,2.0,2.0,5.0,2.368,M2
+41094830966,Barreda Ltd,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,5.0,2.0,3.0,3.0,2.0,2.0,5.0,3.09,M3
+8211387567,"Fonseca, Moreno and Noriega",SEC4,Energía,TE-3,Mediana empresa,2025-12-09,2.0,3.0,2.0,5.0,4.0,3.0,5.0,5.0,3.64,M4
+8378200106,Yáñez-Piña,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,1.0,2.0,1.0,1.0,4.0,5.0,4.0,2.552,M3
+79505498072,"Sarabia, Ros and Revilla",SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,2.0,1.0,1.0,2.0,3.0,5.0,3.0,4.0,2.358,M2
+20440263192,Pina-Luna,SEC3,Construcción,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,5.0,4.0,3.0,4.0,4.0,2.0,3.348,M3
+43899452074,Guerra-Fonseca,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,4.0,2.0,3.0,2.0,4.0,4.0,2.0,1.0,2.78,M3
+19939195260,Lobo-Caballero,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,5.0,3.0,4.0,1.0,2.0,1.0,3.0,4.0,3.234,M3
+19805793319,Vives LLC,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,3.0,4.0,5.0,2.0,3.0,2.0,2.0,2.0,3.377,M3
+85614515407,"Palomino, Arenas and Valcárcel",SEC1,Manufactura,TE-4,Gran empresa,2025-12-09,1.0,4.0,3.0,4.0,4.0,5.0,5.0,5.0,4.092,M4
+35222228357,Bárcena Ltd,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,1.0,3.0,5.0,2.0,3.0,2.0,5.0,2.616,M3
+89055881767,Portero and Sons,SEC3,Construcción,TE-1,Microempresa,2025-12-09,5.0,4.0,5.0,1.0,1.0,2.0,3.0,5.0,2.624,M3
+54930282440,Ocaña-Villalobos,SEC1,Manufactura,TE-3,Mediana empresa,2025-12-09,5.0,3.0,5.0,2.0,3.0,4.0,5.0,1.0,3.63,M4
+5736385014,Pablo LLC,SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,1.0,4.0,4.0,2.0,3.0,4.0,1.0,5.0,2.95,M3
+28116633796,Dueñas-Morales,SEC5,Servicios/Otros,TE-4,Gran empresa,2025-12-09,5.0,1.0,2.0,3.0,2.0,5.0,1.0,2.0,3.036,M3
+4006154987,"Giner, Escobar and Belda",SEC4,Energía,TE-4,Gran empresa,2025-12-09,1.0,2.0,4.0,5.0,1.0,3.0,3.0,5.0,3.443,M3
+48945897273,Atienza-Alberdi,SEC3,Construcción,TE-4,Gran empresa,2025-12-09,3.0,3.0,5.0,2.0,3.0,5.0,4.0,2.0,3.762,M4
+12174281901,Mesa-Huertas,SEC4,Energía,TE-3,Mediana empresa,2025-12-09,3.0,2.0,4.0,2.0,3.0,5.0,1.0,1.0,2.57,M3
+71883667071,"Ruiz, Tudela and Cardona",SEC3,Construcción,TE-4,Gran empresa,2025-12-09,1.0,2.0,3.0,2.0,3.0,3.0,2.0,5.0,2.816,M3
+7760897662,Valderrama Group,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,3.0,2.0,3.0,4.0,2.0,2.0,1.0,2.35,M2
+98671959277,Maestre Inc,SEC5,Servicios/Otros,TE-2,Pequeña empresa,2025-12-09,1.0,5.0,5.0,1.0,4.0,2.0,2.0,5.0,2.673,M3
+86154435906,"Rey, Escribano and Jaume",SEC2,Extractivas,TE-3,Mediana empresa,2025-12-09,4.0,2.0,2.0,5.0,4.0,5.0,4.0,2.0,3.45,M3
+15102458412,Martí LLC,SEC4,Energía,TE-1,Microempresa,2025-12-09,4.0,3.0,2.0,3.0,5.0,2.0,4.0,5.0,2.832,M3
+4788766509,Cáceres Group,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,1.0,4.0,1.0,3.0,4.0,3.0,2.0,4.0,2.76,M3
+66516000596,Domínguez LLC,SEC2,Extractivas,TE-1,Microempresa,2025-12-09,1.0,3.0,5.0,1.0,1.0,5.0,3.0,5.0,2.272,M2
+49590412686,Diez and Sons,SEC3,Construcción,TE-3,Mediana empresa,2025-12-09,4.0,2.0,1.0,1.0,3.0,5.0,4.0,2.0,2.57,M3
+32127296977,Ricart-Solana,SEC2,Extractivas,TE-4,Gran empresa,2025-12-09,5.0,3.0,4.0,5.0,1.0,3.0,2.0,1.0,3.542,M4
+79499625649,Conde Ltd,SEC5,Servicios/Otros,TE-3,Mediana empresa,2025-12-09,4.0,3.0,4.0,1.0,5.0,2.0,4.0,5.0,3.44,M3
+67707347787,"Canet, Expósito and Galan",SEC4,Energía,TE-2,Pequeña empresa,2025-12-09,3.0,2.0,4.0,2.0,4.0,2.0,1.0,5.0,2.745,M3
+24683859169,"Blanca, Montenegro and Sureda",SEC1,Manufactura,TE-2,Pequeña empresa,2025-12-09,2.0,5.0,2.0,1.0,2.0,2.0,5.0,1.0,2.169,M2
+20606130091,Smartlife Peru,,Manufactura,,Microempresa,2026-04-05,1.8,2.0,1.6,2.2,2.6,1.6,2.8,1.2,1.606,M2

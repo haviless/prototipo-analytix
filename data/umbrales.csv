@@ -1,0 +1,6 @@
+Codigo_Nivel,Nombre_Nivel,Score_Min,Score_Max,Descripcion_Referencia
+M1,Tradicional,0.0,1.49,"Empresa con operaciones mayormente manuales, sin digitalización estructurada."
+M2,En Desarrollo Digital,1.5,2.49,Empresa en etapa inicial de adopción digital.
+M3,Integrado,2.5,3.49,Empresa con procesos integrados y uso sistemático de tecnología.
+M4,Inteligente,3.5,4.49,Empresa con uso avanzado de tecnologías habilitadoras.
+M5,Transformado o Autónomo,4.5,5.5,"Empresa plenamente digital, innovadora y autónoma."

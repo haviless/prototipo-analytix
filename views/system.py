@@ -2,14 +2,12 @@ import streamlit as st
 
 from components.header import render_app_header
 from components.sidebar import render_sidebar
-from views import diagnosis, evaluation, home, profile, reports, roadmap
+from views import diagnosis, evaluation, home, maintenance, model_ai, profile, reports, roadmap
 
 
 def render_system_screen(subtitle: str):
     render_sidebar()
     render_app_header(subtitle)
-
-    st.markdown('<div class="card">', unsafe_allow_html=True)
 
     option = st.session_state.menu
 
@@ -23,7 +21,9 @@ def render_system_screen(subtitle: str):
         roadmap.render()
     elif option == "Reportes":
         reports.render()
+    elif option == "Modelo IA" and st.session_state.usuario_rol == "Administrador":
+        model_ai.render()
+    elif option == "Mantenimiento" and st.session_state.usuario_rol == "Administrador":
+        maintenance.render()
     elif option == "Perfil":
         profile.render()
-
-    st.markdown('</div>', unsafe_allow_html=True)

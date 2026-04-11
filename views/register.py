@@ -13,27 +13,29 @@ def render_register_screen():
         st.markdown('<div class="card">', unsafe_allow_html=True)
         st.markdown('<div class="titulo-seccion">Crear cuenta</div>', unsafe_allow_html=True)
 
-        c1, c2 = st.columns(2)
-        with c1:
-            st.text_input("Nombres", placeholder="Ingrese sus nombres")
-        with c2:
-            st.text_input("Apellidos", placeholder="Ingrese sus apellidos")
+        with st.form("form_registro"):
+            c1, c2 = st.columns(2)
+            with c1:
+                nombres = st.text_input("Nombres", placeholder="Ingrese sus nombres")
+            with c2:
+                apellidos = st.text_input("Apellidos", placeholder="Ingrese sus apellidos")
 
-        st.text_input("Empresa", placeholder="Ingrese el nombre de la empresa")
-        st.text_input("Cargo", placeholder="Ingrese su cargo")
-        st.text_input("Correo electrónico", placeholder="Ingrese su correo")
-        st.text_input("Celular", placeholder="Ingrese su número")
+            empresa = st.text_input("Empresa", placeholder="Ingrese el nombre de la empresa")
+            cargo = st.text_input("Cargo", placeholder="Ingrese su cargo")
+            correo = st.text_input("Correo electrónico", placeholder="Ingrese su correo")
+            celular = st.text_input("Celular", placeholder="Ingrese su número")
 
-        c3, c4 = st.columns(2)
-        with c3:
-            st.text_input("Contraseña", type="password", placeholder="Cree una contraseña")
-        with c4:
-            st.text_input("Confirmar contraseña", type="password", placeholder="Repita la contraseña")
+            c3, c4 = st.columns(2)
+            with c3:
+                clave = st.text_input("Contraseña", type="password", placeholder="Cree una contraseña")
+            with c4:
+                confirmar = st.text_input("Confirmar contraseña", type="password", placeholder="Repita la contraseña")
 
-        st.checkbox("Acepto los términos y condiciones")
+            acepta = st.checkbox("Acepto los términos y condiciones")
+            submitted = st.form_submit_button("Registrar cuenta", use_container_width=True)
 
-        if st.button("Registrar cuenta", use_container_width=True, type="primary"):
-            st.success("Cuenta registrada en modo prototipo. Aún no se realiza validación real.")
+        if submitted:
+            st.success("Cuenta registrada en modo prototipo. Ya puede ingresar al sistema.")
             go_to("login")
 
         if st.button("Volver al inicio de sesión", use_container_width=True):

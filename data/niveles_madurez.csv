@@ -1,0 +1,6 @@
+Codigo_Nivel,Nivel,Nombre_Nivel,Descripcion_General,Caracteristicas_Clave,Objetivo_Nivel,Siguiente_Paso
+M1,1,Tradicional,Operaciones manuales o mínimamente digitalizadas.,"Procesos aislados, falta de liderazgo digital.",Reconocer la necesidad de digitalización.,Adoptar herramientas básicas y planificar la estrategia digital.
+M2,2,En Desarrollo Digital,Se incorporan herramientas digitales básicas.,Digitalización parcial y descoordinada.,Consolidar la digitalización inicial.,Integrar procesos internos y crear políticas digitales.
+M3,3,Integrado,Procesos conectados e integrados.,Estandarización y automatización parcial.,Consolidar integración y análisis de datos.,Avanzar hacia decisiones basadas en datos.
+M4,4,Inteligente,Uso consolidado de tecnologías habilitadoras.,Interoperabilidad y autonomía parcial.,Optimizar mediante IA y Big Data.,Integrar toda la cadena de valor digitalmente.
+M5,5,Transformado o Autónomo,Empresa plenamente digital y ágil.,Innovación continua y sostenibilidad.,Mantener liderazgo y resiliencia digital.,Fomentar innovación permanente y sostenibilidad.

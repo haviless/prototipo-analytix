@@ -1,0 +1,5 @@
+Codigo_Tipo_Empresa,Tamano_Empresa,Factor_Escalamiento
+TE-1,Microempresa,0.8
+TE-2,Pequeña empresa,0.9
+TE-3,Mediana empresa,1.0
+TE-4,Gran empresa,1.1

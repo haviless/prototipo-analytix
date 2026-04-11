@@ -13,12 +13,19 @@ def render_login_screen():
         st.markdown('<div class="card">', unsafe_allow_html=True)
         st.markdown('<div class="titulo-seccion">Iniciar sesión</div>', unsafe_allow_html=True)
 
-        st.text_input("Correo electrónico", placeholder="Ingrese su correo corporativo")
-        st.text_input("Contraseña", type="password", placeholder="Ingrese su contraseña")
-        st.checkbox("Recordarme")
+        with st.form("form_login"):
+            correo = st.text_input("Correo electrónico", placeholder="Ingrese su correo corporativo")
+            clave = st.text_input("Contraseña", type="password", placeholder="Ingrese su contraseña")
+            rol = st.selectbox("Tipo de acceso (prototipo)", ["Evaluador", "Administrador"])
+            recordar = st.checkbox("Recordarme")
+            submitted = st.form_submit_button("Ingresar", use_container_width=True)
 
-        if st.button("Ingresar", use_container_width=True, type="primary"):
-            login_user()
+        if submitted:
+            login_user(
+                email=correo or "usuario.demo@empresa.com",
+                empresa="Empresa Demo",
+                rol=rol
+            )
 
         st.markdown("<br>", unsafe_allow_html=True)
         st.markdown(
